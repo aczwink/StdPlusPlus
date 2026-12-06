@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -126,7 +126,7 @@ void OpenTypeFace::SetTableOffset(uint32 tag, const BinaryTreeMap<uint32, uint32
 		return;
 	}
 
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 //Private methods
@@ -185,7 +185,7 @@ void OpenTypeFace::ReadCharMaps(SeekableInputStream &refInput)
 		}
 			break;
 		default:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 }
 

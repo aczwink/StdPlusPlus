@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2019-2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -77,6 +77,6 @@ CompressionAlgorithm ZipReadableFile::MapCompressionMethod(uint16 compressionMet
 			return CompressionAlgorithm::DEFLATE;
 	}
 
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 */

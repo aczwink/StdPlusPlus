@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -31,7 +31,7 @@ static CodingFormatIdMap<uint16> LoadMap()
 
 	twoCCMap.Insert(1, CodingFormatId::PCM_S16LE); //WAVE_FORMAT_PCM
 	twoCCMap.Insert(3, CodingFormatId::PCM_Float32LE); //WAVE_FORMAT_IEEE_FLOAT
-	//twoCCMap.Insert(0x50, CodingFormatId::MP2); //TODO: could also be layer 1
+	//twoCCMap.Insert(0x50, CodingFormatId::MP2); //FIXME: could also be layer 1
 
 	return twoCCMap;
 }
@@ -92,7 +92,7 @@ void ReadWaveHeader(InputStream& inputStream, Stream &stream, uint32 chunkSize, 
 					stream.codingParameters.codingFormat = FormatRegistry::Instance().FindCodingFormatById(CodingFormatId::PCM_S16LE);
 					break;
 				default:
-					NOT_IMPLEMENTED_ERROR; //TODO: implement me
+					NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			}
 
 			stream.codingParameters.vbr = false;
@@ -115,7 +115,7 @@ void ReadWaveHeader(InputStream& inputStream, Stream &stream, uint32 chunkSize, 
 					stream.codingParameters.codingFormat = FormatRegistry::Instance().FindCodingFormatById(CodingFormatId::PCM_Float32LE);
 					break;
 				default:
-					NOT_IMPLEMENTED_ERROR; //TODO: implement me
+					NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			}
 
 			stream.codingParameters.vbr = false;
@@ -138,7 +138,7 @@ void ReadWaveHeader(InputStream& inputStream, Stream &stream, uint32 chunkSize, 
 		}
 			break;
 		default:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 
 	stream.codingParameters.bitRate = avgBytesPerSecond * 8;

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2020-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -25,17 +25,17 @@ using namespace StdXX;
 //Constructor
 gzipCompressor::gzipCompressor(OutputStream &outputStream, const Optional<uint8> &compressionLevel) : Compressor(outputStream)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 //Public methods
 void _stdxx_::gzipCompressor::Flush()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 uint32 _stdxx_::gzipCompressor::WriteBytes(const void *source, uint32 size)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return 0;
 }

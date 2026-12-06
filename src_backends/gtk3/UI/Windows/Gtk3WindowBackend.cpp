@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019-2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -180,17 +180,17 @@ void Gtk3WindowBackend::Show(bool visible)
 
 //NOT IMPLEMENTED
 void _stdxx_::Gtk3WindowBackend::Repaint() {
-    NOT_IMPLEMENTED_ERROR; //TODO: implement me
+    NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::Gtk3WindowBackend::SetBounds(const StdXX::Math::RectD &bounds) {
-    NOT_IMPLEMENTED_ERROR; //TODO: implement me
+    NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::Gtk3WindowBackend::ShowErrorBox(const StdXX::String &title, const StdXX::String &message) const {
-    NOT_IMPLEMENTED_ERROR; //TODO: implement me
+    NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::Gtk3WindowBackend::ShowInformationBox(const StdXX::String &title, const StdXX::String &message) const {
-    NOT_IMPLEMENTED_ERROR; //TODO: implement me
+    NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }

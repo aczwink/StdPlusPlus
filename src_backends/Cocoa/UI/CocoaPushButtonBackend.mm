@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -113,10 +113,10 @@ void CocoaPushButtonBackend::SetText(const StdXX::String &text)
 //OLD STUFF
 void CocoaPushButtonBackend::Repaint()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void CocoaPushButtonBackend::SetEditable(bool enable) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }

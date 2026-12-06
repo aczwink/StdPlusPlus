@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2020-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -31,7 +31,7 @@ GtkOpenGLDeviceContext::GtkOpenGLDeviceContext(Gtk3WidgetBackend& widgetBackend,
 	gtk_widget_realize(gtkWidget); //important!!!
 
 	this->gdkGLContext = gtk_gl_area_get_context(gtkGLArea);
-	ASSERT(this->gdkGLContext, u8"TODO: IMPLEMENT ME");
+	ASSERT(this->gdkGLContext, u8"FIXME: IMPLEMENT ME");
 	this->Init(loader);
 
 	this->Bind();

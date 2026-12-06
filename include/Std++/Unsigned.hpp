@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2022 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -62,7 +62,7 @@ namespace StdXX
 		//Expressions
 		static constexpr uint32 DivCeil(uint32 dividend, uint32 divisor)
 		{
-			return (dividend + (divisor - 1)) / divisor; //TODO: this might actually overflow, whereas dividend / divisor does not
+			return (dividend + (divisor - 1)) / divisor; //FIXME: this might actually overflow, whereas dividend / divisor does not
 		}
 
 		static constexpr uint32 DowncastToClosest(uint64 number)

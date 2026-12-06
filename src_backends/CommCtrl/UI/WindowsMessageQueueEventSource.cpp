@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2017-2018,2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -56,7 +56,7 @@ void WindowsMessageQueueEventSource::DispatchPendingEvents()
 		if(msg.message == WM_QUIT)
 			break;
 
-		TranslateMessage(&msg); //TODO: this is needed when not managing the whole keyboard with RegisterRawInputDevices
+		TranslateMessage(&msg); //FIXME: this is needed when not managing the whole keyboard with RegisterRawInputDevices
 		DispatchMessage(&msg);
 	}
 }
@@ -159,19 +159,19 @@ void WindowsMessageQueueEventSource::DispatchNotificationEvent(Widget &refWidget
 
 bool WindowsMessageQueueEventSource::CheckWaitResults(const WaitResult& waitResults)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return false;
 }
 
 bool WindowsMessageQueueEventSource::HasPendingEvents() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return false;
 }
 
 uint64 WindowsMessageQueueEventSource::QueryWaitInfo(WaitObjectManager& waitObjectManager)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return uint64();
 }
 

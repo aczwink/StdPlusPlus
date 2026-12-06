@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2017-2018,2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -36,7 +36,7 @@ void DeviceContext::CreateOSContext(const RenderTargetWidget &renderTargetWidget
 /*
 void DeviceContext::UnbindOSContext()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: does not belong here
+	NOT_IMPLEMENTED_ERROR; //FIXME: does not belong here
 	wglMakeCurrent(nullptr, nullptr);
 	g_hCurrentGLCtx = nullptr;
 }*/

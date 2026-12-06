@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -156,10 +156,10 @@ void Gtk3TreeViewBackend::AddNodes(GtkTreeStore *store, GtkTreeIter *nodeIter, c
 
 //NOT IMPLEMENTED
 void _stdxx_::Gtk3TreeViewBackend::UpdateSelection() const {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::Gtk3TreeViewBackend::Repaint() {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 //NOT IMPLEMENTED

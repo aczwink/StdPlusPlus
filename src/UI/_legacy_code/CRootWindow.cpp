@@ -86,7 +86,7 @@ void CRootWindow::ProcessEvent()
 			return;
 		}
 
-		//TODO would be a good idea to sleep here a bit
+		//FIXME would be a good idea to sleep here a bit
 	}
 }
 

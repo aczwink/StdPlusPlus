@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -100,13 +100,13 @@ GLXFBConfig ChooseFrameBufferConfig(Display *display, uint8 nSamples)
 //Private methods
 void DeviceContext::DestroyOSContext()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: does not belong here
+	NOT_IMPLEMENTED_ERROR; //FIXME: does not belong here
 	//glXDestroyContext(display, this->deviceState);
 }
 
 void DeviceContext::UnbindOSContext()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: next line was correct implementation
+	NOT_IMPLEMENTED_ERROR; //FIXME: next line was correct implementation
 	//gdk_gl_context_clear_current();
 	//glXMakeCurrent(display, 0, 0);
 }

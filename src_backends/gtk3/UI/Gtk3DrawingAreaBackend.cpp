@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2024-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -42,7 +42,7 @@ public:
 
 	void BezierTo(const Math::Vector2D &refCP0, const Math::Vector2D &refCP1, const Math::Vector2D &refTo) override
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 
 	void ClosePath() override

@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018,2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -57,10 +57,10 @@ TimeZone::TimeZone(const String &timeZoneIdentifier)
 		}
 	}
 #else
-	NOT_IMPLEMENTED_ERROR; //TODO: read time zones from HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Time Zones
+	NOT_IMPLEMENTED_ERROR; //FIXME: read time zones from HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Time Zones
 #endif
 
-	NOT_IMPLEMENTED_ERROR; //TOOD: Illegal time zone identifier
+	NOT_IMPLEMENTED_ERROR; //FIXME: Illegal time zone identifier
 }
 
 //Public methods
@@ -72,7 +72,7 @@ DateTime TimeZone::Translate(const DateTime &dt) const
 	EnumDynamicTimeZoneInformation((DWORD)this->osHandle, &dtzi);
 	GetTimeZoneInformationForYear(dt.Date().Year(), &dtzi, &tzi);
 #else
-	NOT_IMPLEMENTED_ERROR; //TODO: Time zone from registry key (see above)
+	NOT_IMPLEMENTED_ERROR; //FIXME: Time zone from registry key (see above)
 #endif
 
 	if (tzi.DaylightDate.wMonth != 0)
@@ -90,10 +90,10 @@ DateTime TimeZone::Translate(const DateTime &dt) const
 	}
 	else
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return DateTime::FromUnixTimeStamp(0);
 }
 

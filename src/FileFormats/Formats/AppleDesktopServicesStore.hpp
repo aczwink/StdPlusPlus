@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2022-2025 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2022-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -21,7 +21,7 @@
 #include <Std++/Streams/Readers/DataReader.hpp>
 
 //https://en.wikipedia.org/wiki/.DS_Store
-//TODO: file name is always .DS_Store
+//FIXME: file name is always .DS_Store
 class AppleDesktopServicesStore : public FileFormat
 {
 public:

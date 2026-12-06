@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2017-2019,2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -151,43 +151,43 @@ DirectoryIterator WindowsDirectory::end() const
 //NOT IMPLEMENTED
 UniquePointer<OutputStream> _stdxx_::WindowsDirectory::CreateFile(const String & name)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return UniquePointer<OutputStream>();
 }
 
 bool _stdxx_::WindowsDirectory::Exists(const Path & path) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return false;
 }
 
 AutoPointer<const File> _stdxx_::WindowsDirectory::GetFile(const String & name) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return StdXX::AutoPointer<const File>();
 }
 
 FileSystem * _stdxx_::WindowsDirectory::GetFileSystem()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return nullptr;
 }
 
 const FileSystem * _stdxx_::WindowsDirectory::GetFileSystem() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return nullptr;
 }
 
 AutoPointer<const Directory> _stdxx_::WindowsDirectory::GetParent() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return StdXX::AutoPointer<const Directory>();
 }
 
 Path _stdxx_::WindowsDirectory::GetPath() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return Path();
 }
 
@@ -198,18 +198,18 @@ AutoPointer<Directory> _stdxx_::WindowsDirectory::GetSubDirectory(const String &
 
 AutoPointer<const Directory> _stdxx_::WindowsDirectory::GetSubDirectory(const String & name) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return AutoPointer<const Directory>();
 }
 
 uint64 _stdxx_::WindowsDirectory::GetStoredSize() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return uint64();
 }
 
 uint64 _stdxx_::WindowsDirectory::GetSize() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return uint64();
 }*/

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019,2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -66,13 +66,13 @@ public:
 
 	uint32 GetBlockSize() const override
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		return 0;
 	}
 
 	uint32 GetDigestSize() const override
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		return 0;
 	}
 

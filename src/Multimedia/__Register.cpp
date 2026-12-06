@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -105,7 +105,7 @@ void FormatRegistry::RegisterContainerFormats()
 	this->Register(new PNG_Format);
 	this->Register(new WAVE_Format);
 
-	/*//TODO: not ready
+	/*//FIXME: not ready
 	this->Register(new MP4_Format);
 	this->Register(new QuickTimeFormat);*/
 }

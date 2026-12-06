@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -42,7 +42,7 @@ static uint32 MapCodingFormatIdToCompressionValue(CodingFormatId codingFormatId)
 			return entry.fourcc;
 	}
 
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 static CodingFormatId MapCompressionValueToCodingFormatId(uint32 fourcc)
@@ -53,7 +53,7 @@ static CodingFormatId MapCompressionValueToCodingFormatId(uint32 fourcc)
 			return entry.codingFormatId;
 	}
 
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 //Local functions

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2018,2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -373,7 +373,7 @@ void GridLayout::PositionChild(Widget &widget, const Math::RectD &cellBounds)
 
 void GridLayout::ShrinkColumns(float64 totalShrinkWidth, DynamicArray<uint16> &columnWidths)
 {
-	//TODO: try to shrink where widgets allow it
+	//FIXME: try to shrink where widgets allow it
 	float64 shrinkWidthPerCol = totalShrinkWidth / columnWidths.GetNumberOfElements();
 	for (uint16 &columnWidth : columnWidths)
 	{
@@ -383,7 +383,7 @@ void GridLayout::ShrinkColumns(float64 totalShrinkWidth, DynamicArray<uint16> &c
 
 void GridLayout::ShrinkRows(float64 totalShrinkHeight, DynamicArray<uint16> &rowHeights)
 {
-	//TODO: try to shrink where widget allow it
+	//FIXME: try to shrink where widget allow it
 	float64 shrinkHeightPerRow = totalShrinkHeight / rowHeights.GetNumberOfElements();
 	for (uint16 &rowHeight : rowHeights)
 	{

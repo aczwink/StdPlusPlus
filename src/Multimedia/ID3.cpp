@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2023-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -79,7 +79,7 @@ static String ReadID3V2String(uint8 textEncoding, uint32 dataSize, SeekableInput
 		}
 			break;
 		default:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 
 	return buffer;
@@ -160,7 +160,7 @@ static uint32 ReadID3V2Frame(SeekableInputStream& inputStream, SMetaInfo &refMet
 		}
 			break;
 		default:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 
 	return dataSize + 10;

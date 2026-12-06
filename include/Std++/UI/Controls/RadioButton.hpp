@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -42,7 +42,7 @@ namespace StdXX
 			//Inline
 			inline void SetText(const String &text)
 			{
-				NOT_IMPLEMENTED_ERROR; //TODO: next line
+				NOT_IMPLEMENTED_ERROR; //FIXME: next line
 				//this->backend->SetText(text);
 			}
 		};

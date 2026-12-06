@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2020-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -41,10 +41,10 @@ String Parser::GetErrorText() const
 				lines.Push(u8"Wrong format for argument: " + t.Get<1>()->Name());
 				break;
 			default:
-				NOT_IMPLEMENTED_ERROR; //TODO: implement me
+				NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		}
 	}
-	ASSERT_EQUALS(this->matchResult->OptionParseErrors().IsEmpty(), true); //TODO: implement me
+	ASSERT_EQUALS(this->matchResult->OptionParseErrors().IsEmpty(), true); //FIXME: implement me
 
 	if(!this->matchResult->ExtraParameters().IsEmpty())
 		lines.Push(u8"The following parameters could not be recognized: '" + String::Join(this->matchResult->ExtraParameters(), u8"', '") + u8"'");

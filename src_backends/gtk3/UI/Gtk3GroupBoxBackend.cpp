@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -71,6 +71,6 @@ void Gtk3GroupBoxBackend::SetTitle(const String &title)
 
 //NOT IMPLEMENTED
 void _stdxx_::Gtk3GroupBoxBackend::Repaint() {
-    NOT_IMPLEMENTED_ERROR; //TODO: implement me
+    NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 //END OF NOT IMPLEMENTED

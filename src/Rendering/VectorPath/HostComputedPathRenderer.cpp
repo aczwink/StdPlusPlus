@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -31,7 +31,7 @@ HostComputedPathRenderer::HostComputedPathRenderer()
 	//init current state
 	this->state.transform = Matrix3S::Identity();
 	this->state.lineCap = ELineCap::Butt;
-	this->state.miterLimit = 10; //TODO: why this value?
+	this->state.miterLimit = 10; //FIXME: why this value?
 	this->state.strokeColor = Color();
 	this->state.strokeWidth = 1;
 }
@@ -75,7 +75,7 @@ void HostComputedPathRenderer::Fill()
 	//compute all joins for paths
 	for(FlatVectorPath *const& refpPath : this->pathCache)
 	{
-		refpPath->ComputeJoins(0, 2.4); //TODO: WHY THIS MITER LIMIT?
+		refpPath->ComputeJoins(0, 2.4); //FIXME: WHY THIS MITER LIMIT?
 	}
 
 	this->ExpandFill();
@@ -117,7 +117,7 @@ void HostComputedPathRenderer::BevelJoin(const FlatVectorPath::Point& point, con
 
 		if(point.bevelOuter)
 		{
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		}
 		else
 		{
@@ -138,7 +138,7 @@ void HostComputedPathRenderer::BevelJoin(const FlatVectorPath::Point& point, con
 	}
 	else
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 }
 
@@ -186,7 +186,7 @@ void HostComputedPathRenderer::ChooseBevel(bool bevelInner, const FlatVectorPath
 	}
 	else
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 }
 

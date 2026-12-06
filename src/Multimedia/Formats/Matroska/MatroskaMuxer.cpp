@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -47,7 +47,7 @@ void MatroskaMuxer::ComputeTimeScales()
 {
 	this->UpdateTimingInfo();
 
-	ASSERT(this->timeScale.numerator == 1, "If you see this, report to StdXX"); //TODO: what happens if not?
+	ASSERT(this->timeScale.numerator == 1, "If you see this, report to StdXX"); //FIXME: what happens if not?
 
 	//make sure time scale is precise enough
 	while(this->MapSeconds(30) > Signed<int16>::Max())
@@ -165,12 +165,12 @@ void MatroskaMuxer::WriteCodecElement(Stream &stream)
 					this->WriteASCIIElement(MATROSKA_ID_CODECID, MATROSKA_CODEC_PCM_FLOAT_LE);
 					break;
 				default:
-					NOT_IMPLEMENTED_ERROR; //TODO: next
+					NOT_IMPLEMENTED_ERROR; //FIXME: next
 			}
 		}
 		break;
 		case DataType::Subtitle:
-			NOT_IMPLEMENTED_ERROR; //TODO: next
+			NOT_IMPLEMENTED_ERROR; //FIXME: next
 			break;
 		case DataType::Video:
 			{
@@ -377,7 +377,7 @@ void MatroskaMuxer::WriteHeader()
 		this->WriteUIntElement(MATROSKA_ID_DEFAULTDURATION,
 							   static_cast<uint64>((stream->timeScale.Reciprocal() * uint64(1000000000)).ToFloat()));
 
-		//TODO: Language
+		//FIXME: Language
 
 		//CodecID
 		this->WriteCodecElement(*stream);
@@ -411,7 +411,7 @@ void MatroskaMuxer::WriteHeader()
 	}
 	this->EndElement();
 
-	//TODO: chapters
+	//FIXME: chapters
 }
 
 void MatroskaMuxer::WritePacket(const IPacket& packet)

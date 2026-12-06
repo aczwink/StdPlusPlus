@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -26,7 +26,7 @@
 XAudio2DeviceContext::XAudio2DeviceContext(IXAudio2* pXAudio2, LPWSTR deviceId) : pXAudio2(pXAudio2)
 {
 	this->pXAudio2MasteringVoice = nullptr;
-	//TODO: deviceId can't be passed currently because the stupid documentation does not mention WHICH kind of id should be passed here. I tried the device id, its direct sound property shit bla id... nothing works -.-
+	//FIXME: deviceId can't be passed currently because the stupid documentation does not mention WHICH kind of id should be passed here. I tried the device id, its direct sound property shit bla id... nothing works -.-
 	HRESULT hr = this->pXAudio2->CreateMasteringVoice(&this->pXAudio2MasteringVoice, XAUDIO2_DEFAULT_CHANNELS, XAUDIO2_DEFAULT_SAMPLERATE, 0, nullptr, nullptr);
 	ASSERT(hr == S_OK, u8"Report this please!");
 }
@@ -50,15 +50,15 @@ Source * XAudio2DeviceContext::CreateSource()
 
 void XAudio2DeviceContext::SetListenerOrientation(const Math::Vector3s & at, const Math::Vector3s & up)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void XAudio2DeviceContext::SetListenerPosition(const Math::Vector3s & pos)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void XAudio2DeviceContext::SetListenerVelocity(const Math::Vector3s & vel)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019-2020 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -43,12 +43,12 @@ void EventSignal::Clear()
 {
 	uint64 value;
 	ssize_t ret = read(this->waitableHandle.fd, &value, sizeof(value));
-	ASSERT(ret == sizeof(value), u8"TODO: IMPPLEMENT THIS CORRECTLY");
+	ASSERT(ret == sizeof(value), u8"FIXME: IMPPLEMENT THIS CORRECTLY");
 }
 
 void EventSignal::Signal()
 {
 	const uint64 increment = 1;
 	ssize_t ret = write(this->waitableHandle.fd, &increment, sizeof(increment));
-	ASSERT(ret != -1, u8"TODO: IMPPLEMENT THIS CORRECTLY");
+	ASSERT(ret != -1, u8"FIXME: IMPPLEMENT THIS CORRECTLY");
 }

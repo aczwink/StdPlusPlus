@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -28,13 +28,13 @@ using namespace StdXX;
 //Public methods
 uint16 PostscriptTypeface::GetCharWidth(uint16 c) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return 0;
 }
 
 uint32 PostscriptTypeface::GetGlyphIndex(uint32 codePoint) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return 0;
 }
 
@@ -51,7 +51,7 @@ void PostscriptTypeface::ReadPostscriptOutlineTables(const BinaryTreeMap<uint32,
 	//7. Name INDEX
 	this->ReadIndex(refInput);
 
-	//TODO:
+	//FIXME:
 	//Top DICT INDEX
 	//String INDEX
 	//Global Subr INDEX

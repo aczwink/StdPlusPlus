@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2021-2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2021-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -68,10 +68,10 @@ void Gtk3MenuBackend::ShowPopup()
 
 //NOT IMPLEMENTED
 void Gtk3MenuBackend::AppendSeperator() {
-    NOT_IMPLEMENTED_ERROR; //TODO: implement me
+    NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void Gtk3MenuBackend::AppendSubMenu(StdXX::UI::Menu *subMenu) {
-    NOT_IMPLEMENTED_ERROR; //TODO: implement me
+    NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 //NOT IMPLEMENTED

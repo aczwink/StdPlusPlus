@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -88,10 +88,10 @@ void CommCtrlCheckBoxBackend::UpdateCheckState()
 //not implemented
 void _stdxx_::CommCtrlCheckBoxBackend::Repaint()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::CommCtrlCheckBoxBackend::SetEditable(bool enable) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }

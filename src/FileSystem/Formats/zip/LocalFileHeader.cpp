@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2019,2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -90,7 +90,7 @@ void LocalFileHeader::ReadExtraFields(uint16 size, InputStream &inputStream)
 				        }
 				        break;
 				        default:
-				        	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+				        	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			        }
 		        }
 	        	dataReader.Skip(headerSize);
@@ -124,7 +124,7 @@ void LocalFileHeader::ReadExtraFields(uint16 size, InputStream &inputStream)
 			}
 			break;
             default:
-                NOT_IMPLEMENTED_ERROR; //TODO: implement me
+                NOT_IMPLEMENTED_ERROR; //FIXME: implement me
                 /*
                  * inputStream.Skip(headerSize);
                 */
@@ -135,7 +135,7 @@ void LocalFileHeader::ReadExtraFields(uint16 size, InputStream &inputStream)
 void LocalFileHeader::ReadPath(uint16 fileNameSize, InputStream& inputStream)
 {
     TextCodecType textEncoding = TextCodecType::CP437;
-    NOT_IMPLEMENTED_ERROR; //TODO: reimplement me
+    NOT_IMPLEMENTED_ERROR; //FIXME: reimplement me
     //if(Unsigned<uint16>::IsBitSet(this->generalPurposeBitFlag, 11))
         //textEncoding = TextCodecType::UTF8;
 

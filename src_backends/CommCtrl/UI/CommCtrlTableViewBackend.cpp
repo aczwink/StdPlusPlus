@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018-2019 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -126,11 +126,11 @@ void CommCtrlTableViewBackend::SetBounds(const Math::RectD &bounds)
 //NOT IMPLEMENTED:
 void _stdxx_::CommCtrlTableViewBackend::SetEditable(bool enable) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::CommCtrlTableViewBackend::UpdateSelection() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 //:NOT IMPLEMENTED

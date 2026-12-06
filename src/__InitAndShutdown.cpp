@@ -57,7 +57,7 @@ static class : public Memory::Allocator
 public:
 	void* Allocate(uint64 size)
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me, however allocation should actually be forbidden from this place on
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me, however allocation should actually be forbidden from this place on
 		return nullptr;
 	}
 
@@ -85,7 +85,7 @@ public:
 
 	void* Reallocate(void* mem, uint64 size)
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me, however allocation should actually be forbidden from this place on
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me, however allocation should actually be forbidden from this place on
 		return nullptr;
 	}
 } debugExitHandler;

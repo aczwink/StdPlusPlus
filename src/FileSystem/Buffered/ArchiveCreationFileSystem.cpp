@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018-2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -41,7 +41,7 @@ static void ProcessDir(const Path& path, const MemoryDirectory* directory, Binar
 //Public methods
 void ArchiveCreationFileSystem::ChangePermissions(const Path &path, const FileSystem::Permissions &newPermissions)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 Optional<Errors::CreateDirectoryError> ArchiveCreationFileSystem::CreateDirectory(const Path& path, const Permissions *permissions)
@@ -66,19 +66,19 @@ UniquePointer<OutputStream> ArchiveCreationFileSystem::CreateFile(const Path& fi
 	parent->SetChild(filePath.GetName(), file);
 
 	this->isFlushed = false;
-	//TODO: any time data is written to the file, isFlushed should be set to false
+	//FIXME: any time data is written to the file, isFlushed should be set to false
 
 	return file->OpenForWriting();
 }
 
 void ArchiveCreationFileSystem::CreateLink(const Path &linkPath, const Path &linkTargetPath)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void ArchiveCreationFileSystem::DeleteFile(const Path &path)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void ArchiveCreationFileSystem::Flush()
@@ -86,7 +86,7 @@ void ArchiveCreationFileSystem::Flush()
 	if(this->isFlushed)
 		return;
 
-	//TODO: truncate file
+	//FIXME: truncate file
 	this->outputStream->SeekTo(0);
 	this->WriteContainer(*this->outputStream);
 
@@ -95,18 +95,18 @@ void ArchiveCreationFileSystem::Flush()
 
 void ArchiveCreationFileSystem::Move(const Path &from, const Path &to)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 UniquePointer<OutputStream> ArchiveCreationFileSystem::OpenFileForWriting(const Path &path)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return UniquePointer<OutputStream>();
 }
 
 void ArchiveCreationFileSystem::RemoveDirectory(const Path &path)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 

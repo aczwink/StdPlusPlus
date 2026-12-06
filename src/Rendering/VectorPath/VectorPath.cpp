@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -40,7 +40,7 @@ static void TessellateBezier(const Math::Vector2D &refP0, const Math::Vector2D &
 	cp0cp1 = (refCP0 + refCP1) / 2;
 	cp1p1 = (refCP1 + refP1) / 2;
 
-	//TODO: I DONT FULLY UNDERSTAND THE FOLLOWING
+	//FIXME: I DONT FULLY UNDERSTAND THE FOLLOWING
 	//WHAT IS IT WITH THE LENGTHS? and the 0.25 is the tessellation tolerance... what is that exactly?
 	dir = refP1 - refP0;
 	normal = dir.PerpendicularDirection();

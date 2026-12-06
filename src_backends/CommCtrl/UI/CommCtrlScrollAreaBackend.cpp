@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -43,7 +43,7 @@ RectD CommCtrlScrollAreaBackend::GetContentAreaBounds() const
 
 SizeD CommCtrlScrollAreaBackend::GetSizeHint() const
 {
-	//TODO: actually sizes of both scroll bars...
+	//FIXME: actually sizes of both scroll bars...
 	return SizeD(); //no requirements
 }
 
@@ -201,10 +201,10 @@ void CommCtrlScrollAreaBackend::ScrollY(int32 dy)
 //Not implemented:
 void _stdxx_::CommCtrlScrollAreaBackend::Repaint()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implementme
+	NOT_IMPLEMENTED_ERROR; //FIXME: implementme
 }
 
 void _stdxx_::CommCtrlScrollAreaBackend::SetEditable(bool enable) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implementme
+	NOT_IMPLEMENTED_ERROR; //FIXME: implementme
 }

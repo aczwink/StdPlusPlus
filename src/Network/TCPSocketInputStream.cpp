@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -69,25 +69,25 @@ uint32 TCPSocketInputStream::ReadBytes(void *destination, uint32 count)
 			switch(errno)
 			{
 				case EWOULDBLOCK:
-					NOT_IMPLEMENTED_ERROR; //TODO: handle error
+					NOT_IMPLEMENTED_ERROR; //FIXME: handle error
 				case EBADF:
-					NOT_IMPLEMENTED_ERROR; //TODO: handle error
+					NOT_IMPLEMENTED_ERROR; //FIXME: handle error
 				case ECONNREFUSED:
-					NOT_IMPLEMENTED_ERROR; //TODO: handle error
+					NOT_IMPLEMENTED_ERROR; //FIXME: handle error
 				case EFAULT:
-					NOT_IMPLEMENTED_ERROR; //TODO: handle error
+					NOT_IMPLEMENTED_ERROR; //FIXME: handle error
 				case EINTR:
-					NOT_IMPLEMENTED_ERROR; //TODO: handle error
+					NOT_IMPLEMENTED_ERROR; //FIXME: handle error
 				case EINVAL:
-					NOT_IMPLEMENTED_ERROR; //TODO: handle error
+					NOT_IMPLEMENTED_ERROR; //FIXME: handle error
 				case ENOMEM:
-					NOT_IMPLEMENTED_ERROR; //TODO: handle error
+					NOT_IMPLEMENTED_ERROR; //FIXME: handle error
 				case ENOTCONN:
-					NOT_IMPLEMENTED_ERROR; //TODO: handle error
+					NOT_IMPLEMENTED_ERROR; //FIXME: handle error
 				case ENOTSOCK:
-					NOT_IMPLEMENTED_ERROR; //TODO: handle error
+					NOT_IMPLEMENTED_ERROR; //FIXME: handle error
 				default:
-					NOT_IMPLEMENTED_ERROR; //TODO: handle error
+					NOT_IMPLEMENTED_ERROR; //FIXME: handle error
 			}
 		}
 
@@ -108,7 +108,7 @@ uint32 TCPSocketInputStream::Skip(uint32 nBytes)
 		ssize_t bytesReceived = recv(this->socketSystemHandle.i32, (char*)buffer, recvSize, 0); //winsock wants char* -.-
 		if(bytesReceived == -1)
 		{
-			NOT_IMPLEMENTED_ERROR; //TODO: handle error
+			NOT_IMPLEMENTED_ERROR; //FIXME: handle error
 		}
 
 		nBytes -= bytesReceived;

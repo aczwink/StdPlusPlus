@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2021-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -27,7 +27,7 @@ TimeZone::TimeZone(const String &timeZoneIdentifier)
     if(timeZoneIdentifier == tzname[0])
         this->osHandle = tzname[0];
     else
-        NOT_IMPLEMENTED_ERROR; //TODO: implement me
+        NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 //Public methods
@@ -36,7 +36,7 @@ DateTime TimeZone::Translate(const DateTime &dt) const
     if(this->osHandle == tzname[0])
         return dt.AddSeconds(-timezone);
 
-    NOT_IMPLEMENTED_ERROR; //TODO: implement me
+    NOT_IMPLEMENTED_ERROR; //FIXME: implement me
     return DateTime(Date(1, 1, 1), StdXX::Time());
 }
 

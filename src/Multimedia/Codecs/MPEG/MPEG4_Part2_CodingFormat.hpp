@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2020-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -38,7 +38,7 @@ public:
 
 	FeatureDescriptor<AudioSampleType> GetSupportedSampleTypes() const override
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		return FeatureDescriptor<AudioSampleType>();
 	}
 };

@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -31,7 +31,7 @@ CommCtrlRenderTargetWidgetBackend::CommCtrlRenderTargetWidgetBackend(StdXX::UIBa
 	//register keyboard input
 	RAWINPUTDEVICE inputDev;
 	inputDev.dwFlags = 0;
-	//inputDev.dwFlags = RIDEV_NOLEGACY; //TODO: this does only work when we manage the whole window, since this will somehow affect ALL windows this widget participates in (even parents-.-)
+	//inputDev.dwFlags = RIDEV_NOLEGACY; //FIXME: this does only work when we manage the whole window, since this will somehow affect ALL windows this widget participates in (even parents-.-)
 	//commctrl widgets won't receive any key events then
 	inputDev.hwndTarget = this->GetHWND();
 	inputDev.usUsagePage = 1; //'generic desktop' from USB HID usage table
@@ -40,7 +40,7 @@ CommCtrlRenderTargetWidgetBackend::CommCtrlRenderTargetWidgetBackend(StdXX::UIBa
 	//RegisterRawInputDevices(&inputDev, 1, sizeof(RAWINPUTDEVICE));
 
 	//register mouse input
-	inputDev.dwFlags = 0; //TODO: unfortunately we need legacy messages for windows. If ever windows are custom drawn this can be changed
+	inputDev.dwFlags = 0; //FIXME: unfortunately we need legacy messages for windows. If ever windows are custom drawn this can be changed
 	inputDev.usUsage = 2;
 
 	RegisterRawInputDevices(&inputDev, 1, sizeof(RAWINPUTDEVICE));
@@ -100,7 +100,7 @@ void CommCtrlRenderTargetWidgetBackend::OnMessage(WinMessageEvent& event)
 		event.result = 0;
 
 		if (input.header.dwType == RIM_TYPEKEYBOARD)
-			;//TODO: reimplement me
+			;//FIXME: reimplement me
 		else if (input.header.dwType == RIM_TYPEMOUSE)
 			this->DispatchMouseEvents(event.hWnd, input);
 		else
@@ -112,7 +112,7 @@ void CommCtrlRenderTargetWidgetBackend::OnMessage(WinMessageEvent& event)
 
 void _stdxx_::CommCtrlRenderTargetWidgetBackend::SetEditable(bool enable) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 //Private methods
@@ -219,7 +219,7 @@ void CommCtrlRenderTargetWidgetBackend::DispatchMouseEvents(HWND hWnd, RAWINPUT&
 	WPARAM wParam;
 	POINTS pts;
 
-	wParam = 0; //TODO: set extended key modifiers
+	wParam = 0; //FIXME: set extended key modifiers
 
 	pts.x = (SHORT)cursorPos.x;
 	pts.y = (SHORT)cursorPos.y;

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -122,7 +122,7 @@ uint16 x86_64_Decoder::GetOperandSize()
 {
 	uint16 size;
 
-	//TODO: IN 16 BIT MODE THIS IS DIFFERENT
+	//FIXME: IN 16 BIT MODE THIS IS DIFFERENT
 	size = 32;
 
 	return size;

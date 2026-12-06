@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2017-2024 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -26,7 +26,7 @@
 
 namespace StdXX::Multimedia
 {
-	//TODO: Because of binary-compatibility this enum should only be internal. Users should instead use a binary-compatible coding format representation (like string, UTI? etc.)
+	//FIXME: Because of binary-compatibility this enum should only be internal. Users should instead use a binary-compatible coding format representation (like string, UTI? etc.)
 	enum class CodingFormatId
 	{
 		Unknown = -1,
@@ -36,7 +36,7 @@ namespace StdXX::Multimedia
 		AAC,
 		MP3,
 		MS_ADPCM,
-		//TODO: all these PCM formats should be RawAudio and be parameterized using the sample format just as for RawSinglePlaneVideo
+		//FIXME: all these PCM formats should be RawAudio and be parameterized using the sample format just as for RawSinglePlaneVideo
 		PCM_Float32LE,
 		PCM_S16BE,
 		PCM_S16LE,

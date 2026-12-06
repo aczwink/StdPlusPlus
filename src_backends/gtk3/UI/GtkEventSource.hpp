@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -64,7 +64,7 @@ public:
 	//Inline
 	inline void OpenGLWidgetRender(StdXX::UI::Widget *widget)
 	{
-	    NOT_IMPLEMENTED_ERROR; //TODO: next line
+	    NOT_IMPLEMENTED_ERROR; //FIXME: next line
 		//this->DispatchPaintEvent(*widget);
 	}
 };*/

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2025 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2025-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -34,7 +34,7 @@ static void WriteValue(const JSONValue& value, TextWriter& textWriter, uint8 ind
 	switch(value.Type())
 	{
 		case JSONType::Null:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			break;
 		case JSONType::Array:
 		{

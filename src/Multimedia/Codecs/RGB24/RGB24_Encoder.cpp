@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -26,7 +26,7 @@
 //Public methods
 void RGB24_Encoder::Encode(const Frame &frame)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: see BGR24 encoder
+	NOT_IMPLEMENTED_ERROR; //FIXME: see BGR24 encoder
 	/*
 	byte *rgb;
 	RGBPixmap *rgbImage;

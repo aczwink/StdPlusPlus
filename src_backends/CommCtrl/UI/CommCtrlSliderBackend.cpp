@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018,2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -30,8 +30,8 @@ using namespace StdXX::UI;
 //Public methods
 SizeD CommCtrlSliderBackend::GetSizeHint() const
 {
-	//TODO: min width
-	//TODO: this seems to be working... dont known how it is with different fonts
+	//FIXME: min width
+	//FIXME: this seems to be working... dont known how it is with different fonts
 
 	return SizeD(40, 26);
 }
@@ -82,10 +82,10 @@ void CommCtrlSliderBackend::SetRange(uint32 min, uint32 max)
 //not implemented
 void _stdxx_::CommCtrlSliderBackend::Repaint()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::CommCtrlSliderBackend::SetEditable(bool enable) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }

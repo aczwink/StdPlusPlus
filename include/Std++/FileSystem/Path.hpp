@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -47,7 +47,7 @@ namespace StdXX::FileSystem
 	 * title: "blub"
 	 * extension: ""
 	 *
-	 * TODO: example for a relative path
+	 * FIXME: example for a relative path
 	 */
 	class Path
 	{

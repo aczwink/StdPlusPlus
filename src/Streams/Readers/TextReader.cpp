@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -38,7 +38,7 @@ TextReader &TextReader::operator>>(float32 &f)
 {
 	String tmp;
 	*this >> tmp;
-	NOT_IMPLEMENTED_ERROR; //TODO: reimplement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: reimplement me
 	//f = tmp.ToFloat32();
 
 	return *this;

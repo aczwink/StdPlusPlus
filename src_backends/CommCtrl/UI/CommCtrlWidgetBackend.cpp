@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -68,7 +68,7 @@ void CommCtrlWidgetBackend::SetEnabled(bool enable)
 
 void CommCtrlWidgetBackend::SetHint(const StdXX::String & text)
 {
-	//TODO: implement me using a tool tip
+	//FIXME: implement me using a tool tip
 }
 
 void CommCtrlWidgetBackend::Show(bool visible)
@@ -90,7 +90,7 @@ RectD CommCtrlWidgetBackend::ToWinAPIBounds(const RectD &bounds) const
 		parent = parent->GetParent();
 	
 	//parent should be a ContainerWidget
-	ASSERT(parent->GetNumberOfChildren() == 1, u8"TODO: report this please");
+	ASSERT(parent->GetNumberOfChildren() == 1, u8"FIXME: report this please");
 	const WidgetContainer* container = dynamic_cast<const WidgetContainer*>(parent->GetChild(0));
 
 	//transform coordinates
@@ -100,7 +100,7 @@ RectD CommCtrlWidgetBackend::ToWinAPIBounds(const RectD &bounds) const
 																						  
 	//"invert" y axis
 	const Win32Window* wnd = dynamic_cast<const Win32Window*>(parent->_GetBackend());
-	ASSERT(wnd, u8"TODO: report this please");
+	ASSERT(wnd, u8"FIXME: report this please");
 	if (IS_INSTANCE_OF(parent, ScrollArea)) //special
 		origin.y = container->GetSize().height - origin.y;
 	else

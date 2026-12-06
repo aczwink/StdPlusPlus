@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2024-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -52,7 +52,7 @@ public:
 
 	DynamicArray<const CodingFormat *> GetSupportedCodingFormats(DataType dataType) const override
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: imple
+		NOT_IMPLEMENTED_ERROR; //FIXME: imple
 		return DynamicArray<const CodingFormat *>();
 	}
 

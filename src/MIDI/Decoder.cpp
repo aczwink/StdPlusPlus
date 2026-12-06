@@ -47,7 +47,7 @@ uint8 Decoder::DecodeEvent(InputStream& inputStream, SMFEvent& event, uint8 last
             }
             break;
             default:
-                NOT_IMPLEMENTED_ERROR; //TODO: implement me
+                NOT_IMPLEMENTED_ERROR; //FIXME: implement me
         }
     }
     else
@@ -96,7 +96,7 @@ uint8 Decoder::DecodeEvent(InputStream& inputStream, SMFEvent& event, uint8 last
 			}
 			break;
             default:
-                NOT_IMPLEMENTED_ERROR; //TODO: implement me
+                NOT_IMPLEMENTED_ERROR; //FIXME: implement me
         }
     }
 

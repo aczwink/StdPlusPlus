@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -47,7 +47,7 @@ namespace StdXX
 			//Inline
 			inline void Trampoline()
 			{
-				//TODO: this currently does not work stable! see source code
+				//FIXME: this currently does not work stable! see source code
 				void (*f)() = (void(*)())this->trampoline;
 				f();
 			}

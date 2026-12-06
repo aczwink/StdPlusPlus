@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2024-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -57,7 +57,7 @@ void RGBPixmapView::SetPixel(uint16 x, uint16 line, const Math::Vector3S& rgb)
 					*data = (uint8)(rgb[i] * Unsigned<uint8>::Max());
 					break;
 				default:
-					NOT_IMPLEMENTED_ERROR; //TODO: implement me
+					NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			}
 		}
 	}

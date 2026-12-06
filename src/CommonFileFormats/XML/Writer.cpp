@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2020-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -86,11 +86,11 @@ void Writer::OnAddingChild(uint32 index, NodeType nodeType, const String& text)
 		case ElementStateType::AtChildren:
 			if(nodeType == NodeType::TextNode)
 			{
-				NOT_IMPLEMENTED_ERROR; //TODO: implement me
+				NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			}
 			break;
 		case ElementStateType::HaveOneTextNodeChild:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			break;
 	}
 }

@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2019-2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -29,7 +29,7 @@ using namespace StdXX::FileSystem;
 //Public methods
 void ZipDirectory::ChangePermissions(const FileSystem::Permissions &newPermissions)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void ZipDirectory::CreateSubDirectory(const String &name, const Permissions* permissions)
@@ -39,19 +39,19 @@ void ZipDirectory::CreateSubDirectory(const String &name, const Permissions* per
 	this->fileSystem.InformNodeChanged();
 }
 
-//TODO NOT IMPLEMENTED
+//FIXME NOT IMPLEMENTED
 StdXX::UniquePointer<StdXX::OutputStream> _stdxx_::ZipDirectory::CreateFile(const StdXX::String &name) {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return StdXX::UniquePointer<StdXX::OutputStream>();
 }
 
 bool _stdxx_::ZipDirectory::Exists(const Path &path) const {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return false;
 }
 
 bool _stdxx_::ZipDirectory::IsEmpty() const {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return false;
 }
-//END TODO NOT IMPLEMENTED*/
+//END FIXME NOT IMPLEMENTED*/

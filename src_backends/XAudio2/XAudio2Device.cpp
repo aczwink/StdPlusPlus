@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -44,7 +44,7 @@ Audio::DeviceContext * XAudio2Device::CreateDeviceContext() const
 	ASSERT(hr == S_OK, u8"Report this please!");
 	*/
 
-	XAudio2DeviceContext* dc = new XAudio2DeviceContext(this->pXAudio2, deviceId); //TODO: WHICH FUCKING ID SHOULD BE PASSED TO CreateMasteringVoice??????!!!!
+	XAudio2DeviceContext* dc = new XAudio2DeviceContext(this->pXAudio2, deviceId); //FIXME: WHICH FUCKING ID SHOULD BE PASSED TO CreateMasteringVoice??????!!!!
 
 	//propertyStore->Release();
 	CoTaskMemFree(deviceId);
@@ -54,6 +54,6 @@ Audio::DeviceContext * XAudio2Device::CreateDeviceContext() const
 
 String XAudio2Device::GetName() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return String();
 }

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018,2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -61,6 +61,6 @@ void *OpenGL3CoreBackend::LoadWindowSystemOpenGLExtension(const char8_t* extensi
 	return (void *)glXGetProcAddressARB((const GLubyte *)extensionName);
 #endif
 
-	NOT_IMPLEMENTED_ERROR; //TODO: trouble!
+	NOT_IMPLEMENTED_ERROR; //FIXME: trouble!
 	return nullptr;
 }

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -34,7 +34,7 @@ void PCM_EncoderContext<T>::Encode(const Frame& frame)
 	const AudioBuffer *audioBuffer = frame.GetAudioBuffer();
 
 	const AudioSampleFormat& sampleFormat = *this->Parameters().audio.sampleFormat;
-	ASSERT(sampleFormat.sampleType == this->GetSampleType(), u8"TODO: implement this so that it works correctly");
+	ASSERT(sampleFormat.sampleType == this->GetSampleType(), u8"FIXME: implement this so that it works correctly");
 
 	//init packet info
 	Packet *packet = new Packet;

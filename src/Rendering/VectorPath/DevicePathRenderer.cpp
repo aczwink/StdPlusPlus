@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2020 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -55,7 +55,7 @@ void DevicePathRenderer::Sync()
 	//now we render
 
 	//update vertex buffer first
-	//TODO: GL_STREAM_DRAW!!!
+	//FIXME: GL_STREAM_DRAW!!!
 	this->pVertexBuffer->Allocate(this->vertices.GetNumberOfElements(), sizeof(Vertex), &this->vertices[0]);
 
 	//prepare rendering
@@ -70,7 +70,7 @@ void DevicePathRenderer::Sync()
 	for(const RenderEntry& drawCall : this->renderCalls)
 	{
 		this->shaderProgram->SetUniformValue(this->uniformLocations.color, drawCall.color);
-		this->shaderProgram->SetUniformValue(this->uniformLocations.transform, transform); //TODO: this should be in the draw entry
+		this->shaderProgram->SetUniformValue(this->uniformLocations.transform, transform); //FIXME: this should be in the draw entry
 
 		scale = Math::Vector3S(1.0 / (drawCall.boundingRectMax - drawCall.boundingRectMin).x, 1.0 / (drawCall.boundingRectMax - drawCall.boundingRectMin).y, 1);
 		Math::Vector2S translate = { static_cast<float32>(-drawCall.boundingRectMin.x), static_cast<float32>(-drawCall.boundingRectMin.y) };

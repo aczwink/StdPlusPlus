@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2022 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2022-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -76,7 +76,7 @@ ALSAOutputSequencer::~ALSAOutputSequencer()
 //Public methods
 void ALSAOutputSequencer::SendMessage(const uint8 *message, uint8 messageSize)
 {
-    ASSERT(messageSize <= this->bufferSize, u8"TODO: implement this correctly");
+    ASSERT(messageSize <= this->bufferSize, u8"FIXME: implement this correctly");
 
     uint8 offset = 0;
     while (offset < messageSize)
@@ -88,16 +88,16 @@ void ALSAOutputSequencer::SendMessage(const uint8 *message, uint8 messageSize)
         snd_seq_ev_set_direct( &ev );
         long result = snd_midi_event_encode( this->midiEvent, message + offset, messageSize - offset, &ev );
         if ( result < 0 )
-            NOT_IMPLEMENTED_ERROR; //TODO: implement me
+            NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 
         if ( ev.type == SND_SEQ_EVENT_NONE )
-            NOT_IMPLEMENTED_ERROR; //TODO: implement me
+            NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 
         offset += result;
 
         result = snd_seq_event_output( this->seq, &ev );
         if(result < 0)
-            NOT_IMPLEMENTED_ERROR; //TODO: implement me
+            NOT_IMPLEMENTED_ERROR; //FIXME: implement me
     }
     snd_seq_drain_output( this->seq );
 }

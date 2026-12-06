@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019-2020 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -99,7 +99,7 @@ namespace StdXX
 			Entry** newBuckets = new Entry*[nBuckets];
 			for(uint32 i = 0; i < nBuckets; i++)
 				newBuckets[i] = nullptr;
-			//TODO rehash all entries into newBuckets
+			//FIXME rehash all entries into newBuckets
 
 			this->buckets = newBuckets;
 			this->nBuckets = nBuckets;

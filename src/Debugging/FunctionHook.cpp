@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -94,7 +94,7 @@ bool FunctionHook::Hook(void* redirectTargetAddress)
 	CodeAnalysis::AnalyzedProcedure proc = program.AnalyzeProcedure(0); //analyze procedure directly at the offset that we should hook
 	uint32 procSize = proc.ComputeSize();
 	
-	const uint8 jmpSizes[] = {2, 5, 14}; //TODO: a 64 bit jump is also available
+	const uint8 jmpSizes[] = {2, 5, 14}; //FIXME: a 64 bit jump is also available
 	const int64 maxDist[] = { Signed<int8>::Max(), Signed<int32>::Max(), Signed<int64>::Max() };
 	for (uint8 i = 0; i < sizeof(jmpSizes) / sizeof(jmpSizes[0]); i++)
 	{
@@ -113,10 +113,10 @@ bool FunctionHook::Hook(void* redirectTargetAddress)
 			if (this->trampoline)
 				VirtualMemoryFree(this->trampoline, this->trampolineSize);
 
-			//TODO: the detour jump might kill flags registers... in this case we would have to save the state, jump to detour
-			//TODO: when calling trampoline, restore state, then jump to original code... but this again breaks flags...
+			//FIXME: the detour jump might kill flags registers... in this case we would have to save the state, jump to detour
+			//FIXME: when calling trampoline, restore state, then jump to original code... but this again breaks flags...
 
-			//TODO: the trampoline is also difficult since it destroys relative jumps...
+			//FIXME: the trampoline is also difficult since it destroys relative jumps...
 
 			//copy instructions before jmpSize and a relative jump back
 			const uint8 MAX_JUMP_SIZE = 14;
@@ -128,7 +128,7 @@ bool FunctionHook::Hook(void* redirectTargetAddress)
 				j++;
 			}
 			this->trampoline = VirtualMemoryAllocate(prologSize + MAX_JUMP_SIZE, MemoryProtection::Execute_Read_Write);
-			MemCopy(this->trampoline, this->functionAddress, prologSize); //copy function prolog to trampoline //TODO: duh... this is problematic
+			MemCopy(this->trampoline, this->functionAddress, prologSize); //copy function prolog to trampoline //FIXME: duh... this is problematic
 			WriteJump((byte*)this->trampoline + prologSize, (byte*)this->functionAddress + prologSize, MAX_JUMP_SIZE);
 
 			//now detour

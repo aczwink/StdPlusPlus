@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018-2019,2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -37,7 +37,7 @@ const Widget &Gtk3TextEditBackend::GetWidget() const
 }
 
 void _stdxx_::Gtk3TextEditBackend::Repaint() {
-NOT_IMPLEMENTED_ERROR; //TODO: implement me
+NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void Gtk3TextEditBackend::SetEditable(bool enable) const

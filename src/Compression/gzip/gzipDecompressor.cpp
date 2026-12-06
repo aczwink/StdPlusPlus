@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2020-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -39,7 +39,7 @@ gzipDecompressor::gzipDecompressor(InputStream &inputStream, bool verify) : Deco
 //Public methods
 uint32 _stdxx_::gzipDecompressor::GetBytesAvailable() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return 0;
 }
 
@@ -67,15 +67,15 @@ uint32 gzipDecompressor::ReadBytes(void *destination, uint32 count)
 		if(this->inflater->IsAtEnd())
 		{
 			/*
-			 * TODO: this class can only read the first member stream while in theory there could be many.
-			 * TODO: The problem is that the compressed size is not known and therefore the whole file would have to be uncompressed in order to know whether there is only one embedded stream or many
-			 * TODO: in addition, the deflater will read past the end of the deflate input and the rest stays in its input buffer, while it should remain in this->inputStream
-			 * TODO: the zlib stream (ZLIBDecompressor class) has the same problem
+			 * FIXME: this class can only read the first member stream while in theory there could be many.
+			 * FIXME: The problem is that the compressed size is not known and therefore the whole file would have to be uncompressed in order to know whether there is only one embedded stream or many
+			 * FIXME: in addition, the deflater will read past the end of the deflate input and the rest stays in its input buffer, while it should remain in this->inputStream
+			 * FIXME: the zlib stream (ZLIBDecompressor class) has the same problem
 			 */
 			this->reachedEnd = true;
 			if(!this->crc.IsNull())
 			{
-				ASSERT(IS_INSTANCE_OF(&this->inputStream, SeekableInputStream), u8"TODO: do this correctly");
+				ASSERT(IS_INSTANCE_OF(&this->inputStream, SeekableInputStream), u8"FIXME: do this correctly");
 				SeekableInputStream &seekableInputStream = (SeekableInputStream &) this->inputStream;
 				seekableInputStream.Rewind(8);
 				DataReader dataReader(false, seekableInputStream);

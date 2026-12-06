@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -55,7 +55,7 @@ namespace _stdxx_
 #ifdef XPC_FEATURE_SSE3
 			result = _mm_hadd_pd(result, result);
 #else
-#error "TODO: implement sse2 version"
+#error "FIXME: implement sse2 version"
 #endif
 			return result;
 #endif

@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -27,8 +27,8 @@ using namespace StdXX::UI;
 //Public methods
 SizeD CommCtrlPushButtonBackend::GetSizeHint() const
 {
-	//TODO: calc min width
-	//TODO: this seems to be working... dont known how it is with different fonts
+	//FIXME: calc min width
+	//FIXME: this seems to be working... dont known how it is with different fonts
 
 	SIZE size{};
 	this->SendMessage(BCM_GETIDEALSIZE, 0, (LPARAM)&size);
@@ -71,12 +71,12 @@ void CommCtrlPushButtonBackend::OnMessage(WinMessageEvent& event)
 
 void _stdxx_::CommCtrlPushButtonBackend::Repaint()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::CommCtrlPushButtonBackend::SetEditable(bool enable) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void CommCtrlPushButtonBackend::SetText(const StdXX::String & text)

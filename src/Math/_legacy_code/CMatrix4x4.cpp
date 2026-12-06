@@ -12,5 +12,5 @@ CMatrix4x4 CMatrix4x4::LookAtRH(const CVector3 &refCamPos, const CVector3 &refCa
 	lookAt[2] = CVector4(camDirection, -Dot(camDirection, refCamPos));
 	lookAt(3, 3) = 1;
 
-	return lookAt.Transpose(); //TODO: OPTIMIZE THIS
+	return lookAt.Transpose(); //FIXME: OPTIMIZE THIS
 }

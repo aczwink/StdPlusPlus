@@ -21,93 +21,93 @@
 //Namespaces
 using namespace StdXX::CommonFileFormats::PDF;
 
-//TODO: reimplement this. as reference see this: https://github.com/itext/itext7/blob/develop/kernel/src/main/java/com/itextpdf/kernel/font/PdfType0Font.java
+//FIXME: reimplement this. as reference see this: https://github.com/itext/itext7/blob/develop/kernel/src/main/java/com/itextpdf/kernel/font/PdfType0Font.java
 
 //Constructor
 CIDFontType2::CIDFontType2(Type0Font &refParent, SeekableInputStream &refInput) : refParent(refParent), fontDescriptor(*this, refInput)
 {
-	//TODO: source code lost :(
+	//FIXME: source code lost :(
 }
 
 //Public methods
 float32 CIDFontType2::GetAscent() const
 {
-	//TODO: source code lost :(
+	//FIXME: source code lost :(
 	return 0;
 }
 
 float32 CIDFontType2::GetCapHeight() const
 {
-	//TODO: source code lost :(
+	//FIXME: source code lost :(
 	return 0;
 }
 
 uint16 CIDFontType2::GetCharWidth(uint16 c) const
 {
-	//TODO: source code lost :(
+	//FIXME: source code lost :(
 	return 0;
 }
 
 float32 CIDFontType2::GetCharWidth(uint16 c, float32 fontSize) const
 {
-	//TODO: source code lost :(
+	//FIXME: source code lost :(
 	return 0;
 }
 
 float32 CIDFontType2::GetDescent() const
 {
-	//TODO: source code lost :(
+	//FIXME: source code lost :(
 	return 0;
 }
 
 uint16 CIDFontType2::GetGlyphIndex(uint16 c)
 {
-	//TODO: source code lost :(
+	//FIXME: source code lost :(
 	return 0;
 }
 
 float32 CIDFontType2::GetMaxX() const
 {
-	//TODO: source code lost :(
+	//FIXME: source code lost :(
 	return 0;
 }
 
 float32 CIDFontType2::GetMaxY() const
 {
-	//TODO: source code lost :(
+	//FIXME: source code lost :(
 	return 0;
 }
 
 float32 CIDFontType2::GetMinX() const
 {
-	//TODO: source code lost :(
+	//FIXME: source code lost :(
 	return 0;
 }
 
 float32 CIDFontType2::GetMinY() const
 {
-	//TODO: source code lost :(
+	//FIXME: source code lost :(
 	return 0;
 }
 
 StdXX::String CIDFontType2::GetName() const
 {
-	//TODO: source code lost :(
+	//FIXME: source code lost :(
 	return u8"";
 }
 
 void CIDFontType2::Visit(DocumentTreeVisitor &refVisitor)
 {
-	//TODO: source code lost :(
+	//FIXME: source code lost :(
 }
 
 StdXX::String CIDFontType2::GetType() const
 {
-	//TODO: source code lost :(
+	//FIXME: source code lost :(
 	return u8"";
 }
 
 void CIDFontType2::WriteAdditional(StdXX::OutputStream &refOutput)
 {
-	//TODO: source code lost :(
+	//FIXME: source code lost :(
 }

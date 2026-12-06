@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -41,7 +41,7 @@ AudioBuffer *AudioBuffer::Resample(const AudioSampleFormat &fromFormat, const Au
 {
 	AudioBuffer* result = new AudioBuffer(this->GetNumberOfSamplesPerChannel(), toFormat);
 
-	ASSERT(fromFormat.nChannels == toFormat.nChannels, u8"TODO: implement channel mixing");
+	ASSERT(fromFormat.nChannels == toFormat.nChannels, u8"FIXME: implement channel mixing");
 
 	for (uint8 ch = 0; ch < fromFormat.nChannels; ch++)
 	{
@@ -96,7 +96,7 @@ void AudioBuffer::ResampleSingleSample(const void *source, void *dest, AudioSamp
 				}
 				break;
 				default:
-					NOT_IMPLEMENTED_ERROR; //TODO: implement me
+					NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			}
 		}
 		break;
@@ -111,7 +111,7 @@ void AudioBuffer::ResampleSingleSample(const void *source, void *dest, AudioSamp
 					*(int16*)dest = *(const int16*)source;
 					break;
 				default:
-					NOT_IMPLEMENTED_ERROR; //TODO: implement me
+					NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			}
 		}
 		break;
@@ -123,11 +123,11 @@ void AudioBuffer::ResampleSingleSample(const void *source, void *dest, AudioSamp
 					*(uint8*)dest = *(const uint8*)source;
 				break;
 				default:
-					NOT_IMPLEMENTED_ERROR; //TODO: implement me
+					NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			}
 		}
 			break;
 		default:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 }

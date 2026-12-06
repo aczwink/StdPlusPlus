@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018-2022 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -29,7 +29,7 @@ using namespace StdXX::FileSystem;
 //Public methods
 RWFileSystem* SevenZip_FileSystemFormat::CreateFileSystem(const Path & fileSystemPath) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return nullptr;
 }
 
@@ -40,7 +40,7 @@ String SevenZip_FileSystemFormat::GetId() const
 
 String SevenZip_FileSystemFormat::GetName() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return String();
 }
 

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -49,7 +49,7 @@ RectD CocoaScrollAreaBackend::GetContentAreaBounds() const
 
 SizeD CocoaScrollAreaBackend::GetSizeHint() const
 {
-	//TODO: sizes of scroll bars
+	//FIXME: sizes of scroll bars
 	return StdXX::Math::SizeD();
 }
 
@@ -76,10 +76,10 @@ const Widget &CocoaScrollAreaBackend::GetWidget() const
 //NOT IMPLEMENTED
 void _stdxx_::CocoaScrollAreaBackend::Repaint()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::CocoaScrollAreaBackend::SetEditable(bool enable) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }

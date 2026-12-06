@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019-2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -27,7 +27,7 @@ using namespace StdXX;
 //Public methods
 void SlidingDictionary::Copy(uint16 distance, uint16 length, OutputStream &refOutput)
 {
-	//legacy method: TODO remove as soon as all decompressors have adapted
+	//legacy method: FIXME remove as soon as all decompressors have adapted
 
 	while(length)
 	{
@@ -37,7 +37,7 @@ void SlidingDictionary::Copy(uint16 distance, uint16 length, OutputStream &refOu
 
 		//exchange bytes
 		refOutput.WriteBytes(&this->Data()[readIndex], nBytesToWrite);
-		this->CopyToTail(readIndex, nBytesToWrite); //TODO: there is even a bug here, it should say distance and not read index
+		this->CopyToTail(readIndex, nBytesToWrite); //FIXME: there is even a bug here, it should say distance and not read index
 
 		//update
 		length -= (uint16)nBytesToWrite;

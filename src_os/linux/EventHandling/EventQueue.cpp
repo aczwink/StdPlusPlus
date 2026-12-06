@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018-2020 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -34,5 +34,5 @@ void EventQueue::System_WaitForEvents(uint64 timeOut)
 	waitTime.tv_nsec = static_cast<__syscall_slong_t>(timeOut % 1000000000);
 
 	int ret = ppoll(THIS.PollFDs(), THIS.PollFDsCount(), &waitTime, nullptr);
-	ASSERT(ret >= 0, u8"TODO: IMPLEMENT THIS CORRECTLY");
+	ASSERT(ret >= 0, u8"FIXME: IMPLEMENT THIS CORRECTLY");
 }

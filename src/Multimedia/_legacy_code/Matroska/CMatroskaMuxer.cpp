@@ -22,7 +22,7 @@ void CMatroskaMuxer::ComputeTimeScales()
 {
 	this->UpdateTimingInfo();
 
-	ASSERT(this->timeScale.numerator == 1); //TODO: what happens if not?
+	ASSERT(this->timeScale.numerator == 1); //FIXME: what happens if not?
 											
 	//make sure time scale is precise enough
 	while(this->MapSeconds(30) > INT16_MAX)
@@ -315,7 +315,7 @@ void CMatroskaMuxer::WriteHeader()
 			break;
 		}
 
-		//TODO: Language
+		//FIXME: Language
 		
 		//CodecID
 		this->WriteCodecElement(*refpStream);
@@ -353,7 +353,7 @@ void CMatroskaMuxer::WriteHeader()
 	}
 	this->EndElement();
 	
-	//TODO: chapters
+	//FIXME: chapters
 }
 
 void CMatroskaMuxer::WritePacket(const SPacket &refPacket)

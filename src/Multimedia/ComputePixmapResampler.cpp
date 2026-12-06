@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018-2020 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -183,8 +183,8 @@ String ComputePixmapResampler::GenerateMainResampleFunctionCode(uint8 nPixelsPer
 	{
 		const auto &cc = this->sourcePixelFormat.colorComponents[i];
 
-		ASSERT(cc.shift % 8 == 0, u8"TODO: IMPLEMENT NON BYTE INDEX");
-		ASSERT(cc.nBits == 8, u8"TODO: IMPLEMENT OTHER THAN BYTE READING");
+		ASSERT(cc.shift % 8 == 0, u8"FIXME: IMPLEMENT NON BYTE INDEX");
+		ASSERT(cc.nBits == 8, u8"FIXME: IMPLEMENT OTHER THAN BYTE READING");
 
 		//get x and y from global id
 		programCode += u8"lineSize = " + String::Number(this->pixmap.GetLineSize(cc.planeIndex)) + u8";\r\n";
@@ -246,8 +246,8 @@ String ComputePixmapResampler::GenerateReadPixelFunctionCode(uint8 nPixelsPerWor
 		const auto &cc = this->sourcePixelFormat.colorComponents[i];
 		const auto &plane = this->sourcePixelFormat.planes[cc.planeIndex];
 
-		ASSERT(cc.shift % 8 == 0, u8"TODO: IMPLEMENT NON BYTE INDEX");
-		ASSERT(cc.nBits == 8, u8"TODO: IMPLEMENT OTHER THAN BYTE READING");
+		ASSERT(cc.shift % 8 == 0, u8"FIXME: IMPLEMENT NON BYTE INDEX");
+		ASSERT(cc.nBits == 8, u8"FIXME: IMPLEMENT OTHER THAN BYTE READING");
 
 		//get x and y from global id
 		programCode += u8"lineSize = " + String::Number(this->sourcePixelFormat.ComputeLineSize(cc.planeIndex, this->sourceSize.width)) + u8";\r\n";

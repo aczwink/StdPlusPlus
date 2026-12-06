@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2020-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -202,7 +202,7 @@ static void MapPermissions(FileType nodeType, const UniquePointer<Permissions>& 
 
 /*static int fuse_mapper_access(const char *path, int mode)
 {
-	//TODO: implement me!!!
+	//FIXME: implement me!!!
 	return 0;
 }*/
 
@@ -260,7 +260,7 @@ static int fuse_mapper_getattr(const char *path, struct stat *stbuf, struct fuse
 
 /*static int fuse_mapper_getxattr(const char * path, const char * name, char * value, size_t size)
 {
-	//TODO: implement me
+	//FIXME: implement me
 	errno = ENOTSUP;
 	return -1;
 }*/

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -28,6 +28,6 @@ LineEdit::LineEdit()
 	this->sizingPolicy.SetHorizontalPolicy(SizingPolicy::Policy::Expanding);
 	this->sizingPolicy.SetVerticalPolicy(SizingPolicy::Policy::Fixed);
 
-	NOT_IMPLEMENTED_ERROR;//TODO: next line
+	NOT_IMPLEMENTED_ERROR;//FIXME: next line
 	//this->backend = this->GetParentBackend()->CreateChildBackend(_stdxx_::WindowBackendType::LineEdit, this);
 }

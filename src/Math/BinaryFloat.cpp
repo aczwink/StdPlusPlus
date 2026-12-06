@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2021-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2021-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -71,7 +71,7 @@ static void RescaleToPrecision(Rational<Natural>& fraction, Integer& exponent, u
 	Rational<Natural> lowerBound = {Power(Natural(2), Natural(desiredPrecision-1)), 1};
 	while(fraction < lowerBound)
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: shouldn't happen anymore. test :)
+		NOT_IMPLEMENTED_ERROR; //FIXME: shouldn't happen anymore. test :)
 		/*fraction.numerator *= 2; //scale up
 		--this->exponent;*/
 	}
@@ -79,7 +79,7 @@ static void RescaleToPrecision(Rational<Natural>& fraction, Integer& exponent, u
 	Rational<Natural> upperBound = {Power(Natural(2), Natural(desiredPrecision)), 1};
 	while(fraction > upperBound)
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: shouldn't happen anymore. test :)
+		NOT_IMPLEMENTED_ERROR; //FIXME: shouldn't happen anymore. test :)
 		/*fraction.denominator *= 2; //scale down
 		++this->exponent;*/
 	}
@@ -174,4 +174,4 @@ float64 BinaryFloat::ClampTo64Bit() const
 	return value.f64;
 }
 
-//TODO: for printing to string check https://randomascii.wordpress.com/2012/03/08/float-precisionfrom-zero-to-100-digits-2/
+//FIXME: for printing to string check https://randomascii.wordpress.com/2012/03/08/float-precisionfrom-zero-to-100-digits-2/

@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -66,7 +66,7 @@ String Win32Window::GetText() const
 	uint32 length = this->SendMessage(WM_GETTEXTLENGTH, 0, 0);
 	if (length > nCodeUnits)
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 
 	uint32 nCopied = this->SendMessage(WM_GETTEXT, sizeof(buffer) / sizeof(buffer[0]), (LPARAM)buffer);
@@ -91,7 +91,7 @@ Size<uint16> Win32Window::GetTextExtents(const String& string) const
 
 void Win32Window::SetParent(Win32Window *parent)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: reimplement
+	NOT_IMPLEMENTED_ERROR; //FIXME: reimplement
 	/*
 	parent->Realize();
 	this->Realize();

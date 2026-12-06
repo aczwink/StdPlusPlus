@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018-2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -227,7 +227,7 @@ void OpenGLDeviceContext::EnableBlending(bool enabled)
 	if(enabled)
 	{
 		this->glFuncs.glEnable(GL_BLEND);
-		this->glFuncs.glBlendFunc(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA); //TODO: this should be configureable, but mostly this is used, so its fine for now
+		this->glFuncs.glBlendFunc(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA); //FIXME: this should be configureable, but mostly this is used, so its fine for now
 	}
 	else
 		this->glFuncs.glDisable(GL_BLEND);

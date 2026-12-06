@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2020-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -81,7 +81,7 @@ uint32 LZMADecompressor::ReadBytes(void *destination, uint32 count)
 
 uint32 _stdxx_::LZMADecompressor::Skip(uint32 nBytes)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return 0;
 }
 
@@ -109,7 +109,7 @@ void LZMADecompressor::DecompressNextBlock()
 			this->streamEnd = true;
 			break;
 		default:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 
 	this->outBufferCurrent = this->outBuffer;

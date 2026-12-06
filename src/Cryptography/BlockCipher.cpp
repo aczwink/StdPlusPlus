@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -40,7 +40,7 @@ UniquePointer<BlockCipher> BlockCipher::Create(CipherAlgorithm algorithm, const 
 	switch(algorithm)
 	{
 		/*
-		 TODO: this implementation is buggy
+		 FIXME: this implementation is buggy
 		case CipherAlgorithm::AES:
 			return new _stdxx_::AESCipher(key, keyLength);
 		 */

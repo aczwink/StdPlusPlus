@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019-2020 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -50,7 +50,7 @@ ExtZLIBInflater::~ExtZLIBInflater()
 //Public methods
 uint32 _stdxx_::ExtZLIBInflater::GetBytesAvailable() const
 {
-    NOT_IMPLEMENTED_ERROR; //TODO: implement me
+    NOT_IMPLEMENTED_ERROR; //FIXME: implement me
     return 0;
 }
 
@@ -91,7 +91,7 @@ uint32 ExtZLIBInflater::ReadBytes(void *destination, uint32 count)
 
 uint32 _stdxx_::ExtZLIBInflater::Skip(uint32 nBytes)
 {
-    NOT_IMPLEMENTED_ERROR; //TODO: implement me
+    NOT_IMPLEMENTED_ERROR; //FIXME: implement me
     return 0;
 }
 
@@ -121,7 +121,7 @@ bool ExtZLIBInflater::DecompressNextBlock()
         case Z_NEED_DICT:
         case Z_DATA_ERROR:
         case Z_MEM_ERROR:
-            NOT_IMPLEMENTED_ERROR; //TODO: implement me
+            NOT_IMPLEMENTED_ERROR; //FIXME: implement me
     }
 
     this->outBufferCurrent = this->outBuffer;

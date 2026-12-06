@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2020-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -54,7 +54,7 @@ namespace StdXX::Serialization
 			else if (string == u8"false")
 				binding.value = false;
 			else
-				NOT_IMPLEMENTED_ERROR; //TODO: do this correctly
+				NOT_IMPLEMENTED_ERROR; //FIXME: do this correctly
 			this->LeaveElementOrAttribute();
 
 			return *this;

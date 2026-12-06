@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2019-2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -60,12 +60,12 @@ ZipFileSystem::ZipFileSystem(const Path &path, const OpenOptions& openOptions, u
 //Public methods
 void ZipFileSystem::CreateLink(const Path &linkPath, const Path &linkTargetPath)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 bool ZipFileSystem::Exists(const Path &path) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return false;
 }
 
@@ -74,7 +74,7 @@ void ZipFileSystem::Flush()
 	if(this->isFlushed)
 		return;
 
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 AutoPointer<Directory> ZipFileSystem::GetRoot()
@@ -89,7 +89,7 @@ AutoPointer<const Directory> ZipFileSystem::GetRoot() const
 
 void ZipFileSystem::Move(const Path &from, const Path &to)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 SpaceInfo ZipFileSystem::QuerySpace() const

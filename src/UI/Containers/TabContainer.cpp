@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2021-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2021-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -66,7 +66,7 @@ void TabContainer::RemoveChild(Widget* child)
         }
     }
 
-    NOT_IMPLEMENTED_ERROR; //TODO: implement case: child not found
+    NOT_IMPLEMENTED_ERROR; //FIXME: implement case: child not found
 }
 
 //Protected methods

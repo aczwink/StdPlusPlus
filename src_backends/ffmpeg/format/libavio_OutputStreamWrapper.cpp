@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2020-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -40,7 +40,7 @@ static int64_t seek(void *opaque, int64_t offset, int whence)
 	if(whence & AVSEEK_SIZE)
 		return Signed<int64>::Max();
 
-	ASSERT(whence == 0, u8"TODO: IMPLEMENT THIS");
+	ASSERT(whence == 0, u8"FIXME: IMPLEMENT THIS");
 	return wrapper->SeekTo(offset);
 }
 

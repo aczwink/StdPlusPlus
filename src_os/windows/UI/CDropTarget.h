@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2017-2018 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -97,7 +97,7 @@ namespace StdXX
 				for(uint32 i = 0; i < nFiles; i++)
 				{
 					DragQueryFileW(hDrop, i, buffer, sizeof(buffer) / sizeof(buffer[0]));
-					NOT_IMPLEMENTED_ERROR; //TODO: fix below line
+					NOT_IMPLEMENTED_ERROR; //FIXME: fix below line
 					//fileName = UTF16String((uint16 *)buffer);
 
 					pFileTransfer->files.InsertTail(fileName);

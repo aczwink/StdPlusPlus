@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -76,41 +76,41 @@ void XcbXlibWindowBackend::Show(bool visible)
 //NOT IMPLEMENTED
 StdXX::Math::RectD _stdxx_::XcbXlibWindowBackend::GetContentAreaBounds() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return StdXX::Math::RectD();
 }
 
 StdXX::Math::SizeD _stdxx_::XcbXlibWindowBackend::GetSizeHint() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return StdXX::Math::SizeD();
 }
 
 void _stdxx_::XcbXlibWindowBackend::Repaint()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::XcbXlibWindowBackend::SetBounds(const StdXX::Math::RectD &bounds)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::XcbXlibWindowBackend::SetEnabled(bool enable)
 {
-	ASSERT(enable, u8"IMPLEMENT THIS"); //TODO: implement me
+	ASSERT(enable, u8"IMPLEMENT THIS"); //FIXME: implement me
 }
 
 void _stdxx_::XcbXlibWindowBackend::SetHint(const StdXX::String &text)
 {
-	ASSERT(text.IsEmpty(), u8"IMPLEMENT THIS"); //TODO: implement me
+	ASSERT(text.IsEmpty(), u8"IMPLEMENT THIS"); //FIXME: implement me
 }
 
 StdXX::FileSystem::Path _stdxx_::XcbXlibWindowBackend::SelectExistingDirectory(const StdXX::String &title,
                                                                    const StdXX::Function<bool(
 		                                                                   StdXX::FileSystem::Path &)> callback) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return StdXX::FileSystem::Path();
 }
 
@@ -118,21 +118,21 @@ StdXX::FileSystem::Path _stdxx_::XcbXlibWindowBackend::SelectExistingFile(const 
                                                               const StdXX::DynamicArray<StdXX::Tuple<StdXX::String, StdXX::DynamicArray<StdXX::String>>> &filters,
                                                               const StdXX::FileSystem::Path &initialPath) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return StdXX::FileSystem::Path();
 }
 
 void _stdxx_::XcbXlibWindowBackend::SetMenuBar(StdXX::UI::MenuBar *menuBar, _stdxx_::MenuBarBackend *menuBarBackend)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::XcbXlibWindowBackend::ShowErrorBox(const StdXX::String &title, const StdXX::String &message) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::XcbXlibWindowBackend::ShowInformationBox(const StdXX::String &title, const StdXX::String &message) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }

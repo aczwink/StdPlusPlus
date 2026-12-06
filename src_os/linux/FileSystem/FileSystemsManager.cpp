@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -29,9 +29,9 @@ class OSFileSystem &FileSystemsManager::OSFileSystem()
 		void HandleNonCompliantUnlinkError() override
 		{
 			if(errno == EISDIR)
-				NOT_IMPLEMENTED_ERROR; //TODO: linux reports EISDIR for directories
+				NOT_IMPLEMENTED_ERROR; //FIXME: linux reports EISDIR for directories
 			else
-				NOT_IMPLEMENTED_ERROR; //TODO: implement me
+				NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		}
 	} linux_fs;
 

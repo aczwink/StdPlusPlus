@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -99,7 +99,7 @@ Matrix4x4<ScalarType> Matrix4x4<ScalarType>::Inverse() const
 	/**
 	 * This method was copied and changed such that it matches this class.
 	 * This is the 1/det explicit method
-	 * TODO: implement this myself
+	 * FIXME: implement this myself
 	 */
 
 	float32 Coef00 = this->columns[2][2] * this->columns[3][3] - this->columns[3][2] * this->columns[2][3];

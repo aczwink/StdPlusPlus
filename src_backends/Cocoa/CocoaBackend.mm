@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018-2020 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -76,7 +76,7 @@ LabelBackend *CocoaBackend::CreateLabelBackend(UI::Label *label)
 
 MenuBackend *StdXX::CocoaBackend::CreateMenuBackend(StdXX::UI::Menu *menu)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return nullptr;
 }
 
@@ -107,7 +107,7 @@ WidgetBackend *CocoaBackend::CreateSearchBoxBackend(UI::SearchBox &searchBox)
 
 ViewBackend *CocoaBackend::CreateSelectBoxBackend(UI::SelectBox &selectBox)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return nullptr;
 }
 

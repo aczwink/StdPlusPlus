@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -108,7 +108,7 @@ static void ConvertColor(uint16 x, uint16 y, const Pixmap &refSourceImage, Pixma
 					uint32 i = y * refSrcImage.GetWidth() + x;
 					refSrcImage.GetPixel(i, r, g, b, a);
 
-					//TODO: verify what is the best choice here
+					//FIXME: verify what is the best choice here
 					/*
 					//use black as "background"
 					refDestImage.GetRedChannel()[i] = byte((a * r) / 255);

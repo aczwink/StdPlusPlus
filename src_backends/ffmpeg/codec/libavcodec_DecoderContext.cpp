@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018-2024 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -62,7 +62,7 @@ libavcodec_DecoderContext::libavcodec_DecoderContext(DecodingParameters& decodin
 	}
 
 	int ret = avcodec_open2(this->codecContext, codec, nullptr);
-	ASSERT(ret == 0, u8"TODO: not implemented on failure...");
+	ASSERT(ret == 0, u8"FIXME: not implemented on failure...");
 }
 
 //Destructor
@@ -93,7 +93,7 @@ void libavcodec_DecoderContext::Decode(const IPacket & packet)
 	case AVERROR_INVALIDDATA:
 		return; //well nothing we can do... data is corrupt
 	default:
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 	
 	while (ret >= 0)
@@ -141,7 +141,7 @@ void libavcodec_DecoderContext::Decode(const IPacket & packet)
 			this->MapVideoFrame();
 			break;
 		default:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		}
 	}
 }

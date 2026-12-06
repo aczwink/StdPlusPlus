@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018,2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -29,12 +29,12 @@ using namespace StdXX::EventHandling;
 //Private methods
 void EventQueue::System_Init()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void EventQueue::System_WaitForEvents(uint64 timeOut)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 /*//Private methods

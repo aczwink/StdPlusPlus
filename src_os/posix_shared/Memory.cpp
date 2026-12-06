@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -23,15 +23,15 @@
 
 void* StdXX::VirtualMemoryAllocate(uint32 size, MemoryProtection protection)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: probably implement using mmap
+	NOT_IMPLEMENTED_ERROR; //FIXME: probably implement using mmap
 }
 
 void StdXX::VirtualMemoryProtect(void *pMemoryRegion, uint32 size, MemoryProtection protection)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: probably implement using mprotect
+	NOT_IMPLEMENTED_ERROR; //FIXME: probably implement using mprotect
 }
 
 void StdXX::VirtualMemoryFree(void* addr, uint32 size)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: probably implement using munmap
+	NOT_IMPLEMENTED_ERROR; //FIXME: probably implement using munmap
 }

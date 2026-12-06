@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019-2020 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -34,10 +34,10 @@ LZMACompressor::LZMACompressor(OutputStream &outputStream, StdXX::Optional<uint8
 	//init encoder
 	lzma_options_lzma options_lzma;
 	lzma_bool ok = lzma_lzma_preset(&options_lzma, preset);
-	ASSERT(ok == false, u8"TODO: report this please!");
+	ASSERT(ok == false, u8"FIXME: report this please!");
 
 	lzma_ret ret = lzma_alone_encoder(&this->lzmaStream, &options_lzma); //lzma with properties, dictionary size and uncompressed size as header
-	ASSERT(ret == LZMA_OK, u8"TODO: report this please!");
+	ASSERT(ret == LZMA_OK, u8"FIXME: report this please!");
 
 	this->lzmaStream.next_out = this->outputBuffer;
 	this->lzmaStream.avail_out = sizeof(this->outputBuffer);
@@ -103,7 +103,7 @@ bool LZMACompressor::CompressBlock(lzma_action action)
 		case LZMA_STREAM_END:
 			return false;
 		default:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 
 	return true;

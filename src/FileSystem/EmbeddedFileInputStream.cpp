@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -72,7 +72,7 @@ uint32 EmbeddedFileInputStream::ReadBytes(void *destination, uint32 count)
 
 void EmbeddedFileInputStream::SeekTo(uint64 offset)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 uint32 EmbeddedFileInputStream::Skip(uint32 nBytes)

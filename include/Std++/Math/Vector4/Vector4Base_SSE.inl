@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2020 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -50,7 +50,7 @@ namespace _stdxx_
 #ifdef XPC_FEATURE_SSE4_1
 			return _mm_dp_ps(this->mmValue, right, 0xF1);
 #else
-#error "TODO: implement non-sse4.1 version"
+#error "FIXME: implement non-sse4.1 version"
 			/*
 			 * //dot
             norm = _mm_mul_ps(this->mmValue, this->mmValue);

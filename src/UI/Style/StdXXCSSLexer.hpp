@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -75,7 +75,7 @@ namespace _stdxx_
 		inline StdXX::String Expect(Token t)
 		{
 			StdXX::String tokenValue = this->tokenValue;
-			ASSERT(this->currentToken == t, u8"TODO: IMPLEMENT THIS CORRECTLY!");
+			ASSERT(this->currentToken == t, u8"FIXME: IMPLEMENT THIS CORRECTLY!");
 			this->ConsumeCurrentToken();
 
 			return tokenValue;

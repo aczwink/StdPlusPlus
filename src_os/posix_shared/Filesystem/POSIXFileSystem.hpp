@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -77,19 +77,19 @@ namespace _stdxx_
 					case EEXIST:
 						return Errors::CreateDirectoryError::FileExists;
 					case ELOOP:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 					case EMLINK:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 					case ENAMETOOLONG:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 					case ENOENT:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 					case ENOSPC:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 					case ENOTDIR:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 					case EROFS:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 				}
 			}
 
@@ -98,7 +98,7 @@ namespace _stdxx_
 
 		UniquePointer<OutputStream> CreateFile(const Path &filePath) override
 		{
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			return nullptr;
 		}
 
@@ -118,23 +118,23 @@ namespace _stdxx_
 				switch(errno)
 				{
 					case EACCES:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 					case EBUSY:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 					case ELOOP:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 					case ENAMETOOLONG:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 					case ENOENT:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 					case ENOTDIR:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 					case EPERM:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 					case EROFS:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 					case ETXTBSY:
-						NOT_IMPLEMENTED_ERROR; //TODO: implement me
+						NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 					default:
 						this->HandleNonCompliantUnlinkError();
 				}
@@ -233,7 +233,7 @@ namespace _stdxx_
 
 		SpaceInfo QuerySpace() const override
 		{
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			return {};
 		}
 
@@ -252,7 +252,7 @@ namespace _stdxx_
 			int ret = rmdir(this->AsNativePathString(path));
 			if(ret)
 			{
-				NOT_IMPLEMENTED_ERROR; //TODO: implement me
+				NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			}
 		}
 
@@ -260,7 +260,7 @@ namespace _stdxx_
 		//Abstract
 		virtual void HandleNonCompliantUnlinkError()
 		{
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		}
 
 		//Inline

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -48,12 +48,12 @@ void FontDescriptor::Write(OutputStream &outputStream)
 	textWriter << "/Ascent " << this->refFont.GetAscent();
 	textWriter << "/CapHeight " << this->refFont.GetCapHeight();
 	textWriter << "/Descent " << this->refFont.GetDescent();
-	textWriter << "/Flags 32";//TODO
+	textWriter << "/Flags 32";//FIXME
 	textWriter << "/FontBBox [" << this->refFont.GetMinX() << ' ' << this->refFont.GetMinY() << ' ' << this->refFont.GetMaxX() << ' ' << this->refFont.GetMaxY() << ']';
 	textWriter << "/FontFile2 ";
 	indirectRef.Write(outputStream);
 	textWriter << "/FontName/SUBSET+" << this->EncodeName(this->refFont.GetName());
-	textWriter << "/ItalicAngle 0";//TODO
-	textWriter << "/StemV 80";//TODO
+	textWriter << "/ItalicAngle 0";//FIXME
+	textWriter << "/StemV 80";//FIXME
 	textWriter << ">>\n";
 }

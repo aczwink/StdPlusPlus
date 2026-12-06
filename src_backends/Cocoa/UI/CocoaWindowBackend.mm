@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018-2020 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -173,7 +173,7 @@ void CocoaWindowBackend::SetBounds(const StdXX::Math::RectD &area)
 
 void CocoaWindowBackend::SetEnabled(bool enable)
 {
-	//TODO: implement me
+	//FIXME: implement me
 }
 
 void CocoaWindowBackend::SetHint(const StdXX::String &text)
@@ -188,7 +188,7 @@ void CocoaWindowBackend::SetHint(const StdXX::String &text)
 
 void CocoaWindowBackend::SetMenuBar(StdXX::UI::MenuBar *menuBar, MenuBarBackend *menuBarBackend)
 {
-	//TODO: implement me
+	//FIXME: implement me
 }
 
 void CocoaWindowBackend::SetTitle(const StdXX::String &title)
@@ -247,38 +247,38 @@ StdXX::FileSystem::Path CocoaWindowBackend::RunOpenPanel(NSOpenPanel* panel) con
 //OLD STUFF:
 StdXX::Math::SizeD CocoaWindowBackend::GetSizeHint() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return StdXX::Math::SizeD();
 }
 
 NSView *CocoaWindowBackend::GetView() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return nil;
 }
 
 void CocoaWindowBackend::Repaint()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void CocoaWindowBackend::SetEditable(bool enable) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void CocoaWindowBackend::ShowInformationBox(const StdXX::String &title, const StdXX::String &message) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 StdXX::Math::SizeD CocoaWindowBackend::ComputeTextSize(NSString *string, NSFont *font) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return StdXX::Math::SizeD();
 }
 
 void CocoaWindowBackend::ShowErrorBox(const StdXX::String &title, const StdXX::String &message) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }

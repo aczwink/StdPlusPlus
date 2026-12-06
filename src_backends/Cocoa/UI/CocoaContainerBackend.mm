@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -59,7 +59,7 @@ void CocoaContainerBackend::SetBounds(const StdXX::Math::RectD &area)
 
 void CocoaContainerBackend::SetEnabled(bool enable)
 {
-	//TODO: implement me
+	//FIXME: implement me
 }
 
 
@@ -72,12 +72,12 @@ void CocoaContainerBackend::SetEnabled(bool enable)
 //OLD STUFF
 void _stdxx_::CocoaContainerBackend::Repaint()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::CocoaContainerBackend::SetEditable(bool enable) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 Math::SizeD CocoaContainerBackend::GetSizeHint() const

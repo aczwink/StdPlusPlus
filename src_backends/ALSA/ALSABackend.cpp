@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2022 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2022-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -39,7 +39,7 @@ UniquePointer<MIDI::StandardOutputSequencer> ALSABackend::ConnectToOutput(const 
         }
     }
     if(not portExists)
-        NOT_IMPLEMENTED_ERROR; //TODO: implement me
+        NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 
     auto parts = portId.Split(u8":");
     ASSERT_EQUALS(2, parts.GetNumberOfElements());

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -24,17 +24,17 @@ using namespace StdXX;
 //Constructor
 EventWaiter::EventWaiter() : owned(true)
 {
-	//TODO: implement me
+	//FIXME: implement me
 }
 
 //Destructor
 EventWaiter::~EventWaiter()
 {
-	//TODO: implement me
+	//FIXME: implement me
 }
 
 //Public methods
 void EventWaiter::Signal()
 {
-	//TODO: implement me
+	//FIXME: implement me
 }

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -159,7 +159,7 @@ namespace StdXX::FormalLanguages
             unmarkedStates.Push(dfaStartState);
 
             //get all reachable start states from nfa
-            NFAState* nfaStartState = this->states[0]; //TODO: this is really bad... in theory all states could be start states
+            NFAState* nfaStartState = this->states[0]; //FIXME: this is really bad... in theory all states could be start states
             BinaryTreeSet<NFAState*> dfaStartStateSet = nfaStartState->ComputeEpsilonClosure(alphabet.EpsilonValue());
             dfaToNFAStatesMap[dfaStartState] = Move(dfaStartStateSet);
 

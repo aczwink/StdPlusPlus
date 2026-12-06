@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -63,6 +63,6 @@ void Gtk3SliderBackend::SetRange(uint32 min, uint32 max)
 
 //NOT IMPLEMENTED
 void _stdxx_::Gtk3SliderBackend::Repaint() {
-    NOT_IMPLEMENTED_ERROR; //TODO: IMPLEMENT ME
+    NOT_IMPLEMENTED_ERROR; //FIXME: IMPLEMENT ME
 }
 //END OF NOT IMPLEMENTED

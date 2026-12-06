@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2019-2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -30,7 +30,7 @@ using namespace StdXX;
 //Public methods
 void ZipFile::ChangePermissions(const FileSystem::Permissions &newPermissions)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 UniquePointer<InputStream> ZipFile::OpenForReading(bool verify) const
@@ -39,13 +39,13 @@ UniquePointer<InputStream> ZipFile::OpenForReading(bool verify) const
 }
 
 StdXX::UniquePointer<StdXX::OutputStream> _stdxx_::ZipFile::OpenForWriting() {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return StdXX::UniquePointer<StdXX::OutputStream>();
 }
 
 NodeInfo ZipFile::QueryInfo() const
 {
-	//TODO: last mod time and permissions
+	//FIXME: last mod time and permissions
 	return {
 		.size = this->fileHeader.uncompressedSize,
 		.storedSize = this->fileHeader.compressedSize,

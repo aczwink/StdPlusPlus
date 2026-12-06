@@ -25,8 +25,8 @@ CLineEdit::CLineEdit(AWidgetContainer *pParent) : AWidget(pParent)
 //Public methods
 CSize CLineEdit::GetSizeHint() const
 {
-	//TODO: min width
-	//TODO: this seems to be working... dont known how it is with different fonts
+	//FIXME: min width
+	//FIXME: this seems to be working... dont known how it is with different fonts
 
 	return CSize(0, 21);
 }

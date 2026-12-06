@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2020-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -58,7 +58,7 @@ AudioSampleFormat ffmpeg_Extension::MapAudioSampleFormat(const AVChannelLayout& 
 				case 2:
 					break; //don't need to do something here
 				case AV_CH_LAYOUT_5POINT1:
-					NOT_IMPLEMENTED_ERROR; //TODO: reimplement me
+					NOT_IMPLEMENTED_ERROR; //FIXME: reimplement me
 					audioSampleFormat.channels[0].speaker = SpeakerPosition::Front_Left;
 					audioSampleFormat.channels[1].speaker = SpeakerPosition::Front_Right;
 					audioSampleFormat.channels[2].speaker = SpeakerPosition::Front_Center;
@@ -72,7 +72,7 @@ AudioSampleFormat ffmpeg_Extension::MapAudioSampleFormat(const AVChannelLayout& 
 		}
 		break;
 		default:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 
 	return audioSampleFormat;

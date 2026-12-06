@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018-2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -32,12 +32,12 @@ using namespace StdXX::FileSystem;
 //Public methods
 void SevenZip_FileSystem::Flush()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 AutoPointer<const Node> SevenZip_FileSystem::GetNode(const Path &path) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return StdXX::AutoPointer<const StdXX::FileSystem::Node>();
 }
 
@@ -61,21 +61,21 @@ CompressionAlgorithm SevenZip_FileSystem::MapCodecId(byte(&codecId)[16], uint8 c
 		}
 		break;
 		default:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		}
 	}
 	break;
 	case 0x21: //LZMA2
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		//return CompressionAlgorithm::LZMA2;
 	default:
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 }
 
 uint8 SevenZip_FileSystem::ReadArchiveProperties()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: this method was never tested
+	NOT_IMPLEMENTED_ERROR; //FIXME: this method was never tested
 	/*
 	DataReader reader(false, *this->containerInputStream); //7z is little endian
 
@@ -90,7 +90,7 @@ uint8 SevenZip_FileSystem::ReadArchiveProperties()
 		reader.Skip(propertySize); //property data
 	}
 
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me*/
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me*/
 	/*return -1;
 }
 
@@ -108,7 +108,7 @@ void SevenZip_FileSystem::ReadCodersInfo(CodersInfo& codersInfo, InputStream& in
 	{
 		uint64 dataStreamIndex = this->ReadVariableLengthUInt(inputStream);
 
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 	else
 	{
@@ -141,7 +141,7 @@ void SevenZip_FileSystem::ReadDigests(uint64 nStreams, InputStream& inputStream)
 	uint64 nDefinedDigests;
 	if (!allAreDefined)
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 	else
 	{
@@ -176,7 +176,7 @@ void SevenZip_FileSystem::ReadFilesInfo(InputStream& inputStream)
 			size--;
 			if (external)
 			{
-				NOT_IMPLEMENTED_ERROR; //TODO: implement me
+				NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			}
 
 			if (size)
@@ -194,7 +194,7 @@ void SevenZip_FileSystem::ReadFilesInfo(InputStream& inputStream)
 			uint64 nDefined;
 			if (!allAreDefined)
 			{
-				NOT_IMPLEMENTED_ERROR; //TODO: implement me
+				NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			}
 			else
 			{
@@ -203,7 +203,7 @@ void SevenZip_FileSystem::ReadFilesInfo(InputStream& inputStream)
 			bool external = reader.ReadByte() != 0;
 			if (external)
 			{
-				NOT_IMPLEMENTED_ERROR; //TODO: implement me
+				NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			}
 
 			for (uint64 i = 0; i < nDefined; i++)
@@ -217,7 +217,7 @@ void SevenZip_FileSystem::ReadFilesInfo(InputStream& inputStream)
 			reader.Skip(size);
 			break;
 		default:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		}
 	}
 }
@@ -246,7 +246,7 @@ void SevenZip_FileSystem::ReadFolder(Folder& folder, InputStream& inputStream)
 		if (flags & 0x10)
 		{
 			//complex
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		}
 
 		if (flags & 0x20)
@@ -281,7 +281,7 @@ void SevenZip_FileSystem::ReadHeader(uint64 offset, uint64 size)
 		const auto& coder = streamsInfo.codersInfo->folderInfos[0].folder.coders[0];
 
 		UniquePointer<Decompressor> decompressor;
-		NOT_IMPLEMENTED_ERROR; //TODO: reimplement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: reimplement me
 		//UniquePointer<Decompressor> decompressor = Decompressor::CreateRaw(coder.method, limiter, &(*coder.properties)[0], coder.properties->GetNumberOfElements(), streamsInfo.codersInfo->folderInfos[0].uncompressedSize);
 
 		decompressor->ReadBytes(&id, 1);
@@ -293,7 +293,7 @@ void SevenZip_FileSystem::ReadHeader(uint64 offset, uint64 size)
 	case PropertyId::kHeader:
 		this->ReadHeaderData(this->containerInputStream);
 	default:
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 }
 
@@ -406,10 +406,10 @@ void SevenZip_FileSystem::ReadSubStreamsInfo(const StreamsInfo& streamsInfo, Inp
 
 	if (id == (byte)PropertyId::kSize)
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: this doesnt work correctly
+		NOT_IMPLEMENTED_ERROR; //FIXME: this doesnt work correctly
 		for (uint64 i = 0; i < streamsInfo.codersInfo->folderInfos.GetNumberOfElements(); i++)
 		{
-			for (uint64 j = 0; j < 1; j++) //TODO: implement this for nOutputStreams
+			for (uint64 j = 0; j < 1; j++) //FIXME: implement this for nOutputStreams
 			{
 				this->ReadVariableLengthUInt(inputStream);
 			}
@@ -420,7 +420,7 @@ void SevenZip_FileSystem::ReadSubStreamsInfo(const StreamsInfo& streamsInfo, Inp
 
 	if (id == (byte)PropertyId::kCRC)
 	{
-		uint64 nUnknownCRC = 1; //TODO: implement me
+		uint64 nUnknownCRC = 1; //FIXME: implement me
 		this->ReadDigests(nUnknownCRC, inputStream);
 		id = reader.ReadByte();
 	}

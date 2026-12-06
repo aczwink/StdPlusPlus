@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -36,7 +36,7 @@ void CocoaWidgetBackend::SetBounds(const StdXX::Math::RectD &area)
 
 void CocoaWidgetBackend::SetEnabled(bool enable)
 {
-	//TODO: implement me
+	//FIXME: implement me
 }
 
 void CocoaWidgetBackend::Show(bool visible)

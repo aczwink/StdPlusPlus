@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2019-2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -28,7 +28,7 @@ using namespace StdXX::FileSystem;
 //Public methods
 NodeInfo ZipLink::QueryInfo() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return NodeInfo();
 }
 
@@ -42,5 +42,5 @@ Path ZipLink::ReadTarget() const
 
 void ZipLink::ChangePermissions(const FileSystem::Permissions &newPermissions)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }*/

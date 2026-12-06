@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -53,7 +53,7 @@ String BMP_Format::GetName() const
 
 DynamicArray<const CodingFormat *> BMP_Format::GetSupportedCodingFormats(DataType dataType) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return DynamicArray<const CodingFormat *>();
 }
 

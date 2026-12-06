@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -32,7 +32,7 @@ namespace StdXX
             virtual ~IFrameBuffer() {}
 
             //Abstract
-            virtual uint32 GetStatus() const = 0; //TODO: only for debugging... throw it out
+            virtual uint32 GetStatus() const = 0; //FIXME: only for debugging... throw it out
             virtual void SetColorBuffer(Texture2D *pTexture) = 0;
             virtual void SetDepthBuffer(Texture2D *pTexture) = 0;
         };

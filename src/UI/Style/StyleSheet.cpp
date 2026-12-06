@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019,2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -164,7 +164,7 @@ StyleSelector StyleSheet::ParseSimpleSelector(_stdxx_::StdXXCSSLexer& lexer) con
 		case Token::Colon: //a pseudo class
 		{
 			lexer.ConsumeCurrentToken(false);
-			ASSERT(lexer.GetCurrentToken() == Token::String, u8"TODO: DO THIS CORRECTLY");
+			ASSERT(lexer.GetCurrentToken() == Token::String, u8"FIXME: DO THIS CORRECTLY");
 			pseudoClasses.Push(lexer.GetTokenValue());
 		}
 		break;
@@ -242,8 +242,8 @@ StyleValue StyleSheet::ParseValue(const String& value) const
 	//check for "rem" length
 	if (value.EndsWith(u8"rem"))
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: reimplement me
-		//return value.SubString(0, value.GetLength() - 3).ToFloat() * 16; //TODO: 16px default root element font size. this should be of course dependant on root
+		NOT_IMPLEMENTED_ERROR; //FIXME: reimplement me
+		//return value.SubString(0, value.GetLength() - 3).ToFloat() * 16; //FIXME: 16px default root element font size. this should be of course dependant on root
 	}
 
 	return value;

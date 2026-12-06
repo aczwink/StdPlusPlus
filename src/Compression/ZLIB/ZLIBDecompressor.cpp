@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -43,7 +43,7 @@ ZLIBDecompressor::ZLIBDecompressor(InputStream &inputStream, bool verify) : Deco
 			compressionAlgorithm = CompressionAlgorithm::DEFLATE;
 			break;
 		default:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 
 	uint8 flags = dataReader.ReadByte();
@@ -57,7 +57,7 @@ ZLIBDecompressor::ZLIBDecompressor(InputStream &inputStream, bool verify) : Deco
 
 	if(flags & 0x20)
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: present dictionary....
+		NOT_IMPLEMENTED_ERROR; //FIXME: present dictionary....
 	}
 
 	this->wrapperInputStream = new LimitedEndInputStream(inputStream, 4);
@@ -67,13 +67,13 @@ ZLIBDecompressor::ZLIBDecompressor(InputStream &inputStream, bool verify) : Deco
 //Public methods
 uint32 _stdxx_::ZLIBDecompressor::GetBytesAvailable() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return 0;
 }
 
 bool _stdxx_::ZLIBDecompressor::IsAtEnd() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return false;
 }
 
@@ -107,7 +107,7 @@ uint32 ZLIBDecompressor::ReadBytes(void *destination, uint32 count)
 
 uint32 _stdxx_::ZLIBDecompressor::Skip(uint32 nBytes)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return 0;
 }
 

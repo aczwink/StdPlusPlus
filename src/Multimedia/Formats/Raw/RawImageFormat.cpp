@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -39,7 +39,7 @@ Muxer *RawImageFormat::CreateMuxer(SeekableOutputStream &outputStream) const
 
 /*CodecId RawImageFormat::GetDefaultCodec(DataType dataType) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	if(dataType == DataType::Video)
 		return CodecId::Unknown;
 

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -36,12 +36,12 @@ namespace _stdxx_
 			if(Math::IsValueInInterval(b, 32_u8, 0x7E_u8))
 				return b;
 
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		}
 
 		void WriteCodePoint(uint32 codePoint, OutputStream &outputStream) const override
 		{
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		}
 	};
 }

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2020-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -51,28 +51,28 @@ void XcbXlibRenderTargetWidgetBackend::Show(bool visible)
 //NOT IMPLEMENTED
 StdXX::Math::SizeD _stdxx_::XcbXlibRenderTargetWidgetBackend::GetSizeHint() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return StdXX::Math::SizeD();
 }
 
 void _stdxx_::XcbXlibRenderTargetWidgetBackend::Repaint()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::XcbXlibRenderTargetWidgetBackend::SetBounds(const StdXX::Math::RectD &bounds)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::XcbXlibRenderTargetWidgetBackend::SetEnabled(bool enable)
 {
-	ASSERT(enable, u8"IMPLEMENT THIS"); //TODO: implement me
+	ASSERT(enable, u8"IMPLEMENT THIS"); //FIXME: implement me
 }
 
 void _stdxx_::XcbXlibRenderTargetWidgetBackend::SetHint(const StdXX::String &text)
 {
-	ASSERT(text.IsEmpty(), u8"IMPLEMENT THIS"); //TODO: implement me
+	ASSERT(text.IsEmpty(), u8"IMPLEMENT THIS"); //FIXME: implement me
 }
 //END OF NOT IMPLEMENTED
 

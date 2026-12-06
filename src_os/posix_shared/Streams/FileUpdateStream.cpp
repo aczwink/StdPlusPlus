@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2019-2020 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -42,7 +42,7 @@ FileUpdateStream::~FileUpdateStream()
 
 void FileUpdateStream::Flush()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 uint64 FileUpdateStream::QueryRemainingBytes() const
@@ -57,12 +57,12 @@ uint32 FileUpdateStream::ReadBytes(void *destination, uint32 count)
 
 uint32 FileUpdateStream::Skip(uint32 nBytes)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return 0;
 }
 
 uint32 FileUpdateStream::WriteBytes(const void *source, uint32 size)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return 0;
 }

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2022-2025 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2022-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -20,7 +20,7 @@
 #include <Std++/FileFormats/CommonFileFormats.hpp>
 #include <Std++/Streams/Readers/DataReader.hpp>
 
-//TODO: file names always start with ._
+//FIXME: file names always start with ._
 class AppleDoubleFormat : public FileFormat
 {
 public:
@@ -63,7 +63,7 @@ public:
 				case 9: //finder info
 					break;
 				default:
-					NOT_IMPLEMENTED_ERROR; //TODO: implement me
+					NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			}
 		}
 

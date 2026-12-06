@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018,2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -30,8 +30,8 @@ using namespace StdXX::UI;
 //Public methods
 SizeD CommCtrlSpinBoxBackend::GetSizeHint() const
 {
-	//TODO: min width
-	//TODO: this seems to be working... dont known how it is with different fonts
+	//FIXME: min width
+	//FIXME: this seems to be working... dont known how it is with different fonts
 
 	return SizeD(40, 26);
 }
@@ -58,7 +58,7 @@ void CommCtrlSpinBoxBackend::OnMessage(WinMessageEvent& event)
 		{
 			//remove the thousands seperator from text
 			String text = this->editControl.GetText();
-			text = text.Replace(u8".", u8""); //TODO: can this be another char based on locale?!
+			text = text.Replace(u8".", u8""); //FIXME: can this be another char based on locale?!
 
 			Variant value;
 			value.i32 = text.ToInt32();
@@ -125,10 +125,10 @@ void CommCtrlSpinBoxBackend::Show(bool visible)
 //not implemented
 void _stdxx_::CommCtrlSpinBoxBackend::Repaint()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void _stdxx_::CommCtrlSpinBoxBackend::SetEditable(bool enable) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }

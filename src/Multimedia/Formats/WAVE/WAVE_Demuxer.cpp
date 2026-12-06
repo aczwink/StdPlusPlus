@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -64,7 +64,7 @@ void WAVE_Demuxer::ReadHeader()
 				this->inputStream.Skip(chunkSize);
 				break;
 			default:
-				NOT_IMPLEMENTED_ERROR; //TODO: implement me
+				NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		}
 	}
 	this->inputStream.SeekTo(this->dataOffset);
@@ -74,7 +74,7 @@ void WAVE_Demuxer::ReadHeader()
 
 void WAVE_Demuxer::Seek(uint64 timestamp, const class TimeScale &timeScale)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 //Private methods
@@ -98,11 +98,11 @@ void WAVE_Demuxer::CalculateDuration(uint16 bitsPerSample, uint32 readSampleCoun
 				stream->duration = readSampleCount ? readSampleCount : computedSampleCount;
 				break;
 			default:
-				NOT_IMPLEMENTED_ERROR; //TODO: implement me
+				NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		}
 	}
 	else
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void WAVE_Demuxer::ReadFmtChunk(uint32 chunkSize, uint16 &refBitsPerSample)

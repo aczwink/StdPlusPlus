@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2023-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -70,7 +70,7 @@ namespace StdXX::FormalLanguages
                 }
                 else
                 {
-                    NOT_IMPLEMENTED_ERROR; //TODO: implement me
+                    NOT_IMPLEMENTED_ERROR; //FIXME: implement me
                 }
             }
             this->characterClasses.Push(ccCopy);

@@ -30,7 +30,7 @@ static CString ID3V1_MapGenre(uint8 genre)
 	if(genre > 115)
 		return "Unknown";
 	
-	ASSERT(genre < sizeof(genres) / sizeof(genres[0])); //TODO: until table is complete this needs to stay here
+	ASSERT(genre < sizeof(genres) / sizeof(genres[0])); //FIXME: until table is complete this needs to stay here
 	
 	return genres[genre];
 }

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2020 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -106,19 +106,19 @@ uint64 GtkEventSource::QueryWaitInfo(EventHandling::WaitObjectManager &waitObjec
 //Public slots
 void GtkEventSource::ChangedSlot(GtkComboBox *gtkComboBox, gpointer user_data)
 {
-    NOT_IMPLEMENTED_ERROR; //TODO: next line
+    NOT_IMPLEMENTED_ERROR; //FIXME: next line
     // l_gtkEvtSrc->DispatchSelectionChangedEvent(*(ComboBox *)user_data);
 }
 
 void GtkEventSource::CheckResizeSlot(GtkContainer *container, gpointer user_data)
 {
-    NOT_IMPLEMENTED_ERROR; //TODO: next line
+    NOT_IMPLEMENTED_ERROR; //FIXME: next line
 	//l_gtkEvtSrc->DispatchResizedEvent(*(Window *)user_data);
 }
 
 void GtkEventSource::ClickedSlot(GtkButton *button, gpointer user_data)
 {
-    NOT_IMPLEMENTED_ERROR; //TODO: next line
+    NOT_IMPLEMENTED_ERROR; //FIXME: next line
     /*
 	if(GTK_IS_RADIO_BUTTON(button))
 		l_gtkEvtSrc->DispatchActivatedEvent(*(RadioButton *) user_data);
@@ -127,7 +127,7 @@ void GtkEventSource::ClickedSlot(GtkButton *button, gpointer user_data)
 
 void GtkEventSource::EmitResizingEvent(Widget &widget, const Math::RectD &newBounds)
 {
-    NOT_IMPLEMENTED_ERROR; //TODO: next line
+    NOT_IMPLEMENTED_ERROR; //FIXME: next line
 	//l_gtkEvtSrc->DispatchResizingEvent(widget, newBounds);
 }
 
@@ -137,7 +137,7 @@ bool GtkEventSource::ScrollSlot(GtkWidget *gtkWidget, GdkEventScroll *event, gpo
 
 	Widget *widget = (Widget *)user_data;
 
-    NOT_IMPLEMENTED_ERROR; //TODO: next line
+    NOT_IMPLEMENTED_ERROR; //FIXME: next line
     /*
 	switch(event->direction)
 	{
@@ -154,6 +154,6 @@ bool GtkEventSource::ScrollSlot(GtkWidget *gtkWidget, GdkEventScroll *event, gpo
 
 void GtkEventSource::TreeSelectionSlot(GtkTreeSelection *treeSelection, gpointer user_data)
 {
-    NOT_IMPLEMENTED_ERROR; //TODO: next line
+    NOT_IMPLEMENTED_ERROR; //FIXME: next line
 	//l_gtkEvtSrc->DispatchSelectionChangedEvent(*(TreeView *)user_data);
 }*/

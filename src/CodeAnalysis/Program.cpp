@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -67,7 +67,7 @@ AnalyzedProcedure Program::AnalyzeProcedure(uint32 offset) const
 		const DecodedInstruction& instr = this->instructions[index++];
 		result.AddInstruction(instr);
 
-		//TODO: this does not analyze for branches etc. I.e. it only searches for the first terminating instruction. However, this may be false as it just termiantes one execution path (i.e. branches)
+		//FIXME: this does not analyze for branches etc. I.e. it only searches for the first terminating instruction. However, this may be false as it just termiantes one execution path (i.e. branches)
 		
 		if (IS_INSTANCE_OF(instr.instruction.operator->(), JumpInstruction))
 		{

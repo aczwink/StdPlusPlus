@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -68,7 +68,7 @@ void HuffmanDecoder::AddSymbol(uint16 symbol, uint16 codeWord, uint8 bitLength)
 		if(codeWord & 0x8000) //test highest bit
 			index++;
 
-		ASSERT(this->pNodes[index] >= 0, u8"TODO: do this correctly"); //we should never hit a leaf
+		ASSERT(this->pNodes[index] >= 0, u8"FIXME: do this correctly"); //we should never hit a leaf
 
 		if(this->pNodes[index] > 0)
 		{
@@ -90,7 +90,7 @@ void HuffmanDecoder::AddSymbol(uint16 symbol, uint16 codeWord, uint8 bitLength)
 	if(codeWord & 0x8000)
 		index++;
 
-	ASSERT(this->pNodes[index] == STATE_INVALID, u8"TODO: do this correctly");
+	ASSERT(this->pNodes[index] == STATE_INVALID, u8"FIXME: do this correctly");
 
 	this->pNodes[index] = ~symbol;
 }
@@ -108,7 +108,7 @@ void HuffmanDecoder::ConstructCanonical(const uint8 *pBitLengths, uint16 nBitLen
 			maxBitLength = pBitLengths[i];
 	}
 
-	ASSERT(maxBitLength < 16, u8"TODO: do this correctly");
+	ASSERT(maxBitLength < 16, u8"FIXME: do this correctly");
 
 	//add symbols
 	codeWord = 0;
@@ -138,7 +138,7 @@ uint16 HuffmanDecoder::Decode(BitInputStreamBitReversed &refBitInput) const
 		if(refBitInput.Read(1))
 			index++;
 
-		ASSERT(this->pNodes[index] != STATE_INVALID, u8"TODO: do this correctly");
+		ASSERT(this->pNodes[index] != STATE_INVALID, u8"FIXME: do this correctly");
 
 		if(this->pNodes[index] < 0)
 			return ~this->pNodes[index];

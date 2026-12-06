@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -63,7 +63,7 @@ Inflater::Inflater(InputStream &inputStream) : Decompressor(inputStream), dictio
 //Public methods
 uint32 _stdxx_::Inflater::GetBytesAvailable() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return 0;
 }
 
@@ -95,7 +95,7 @@ uint32 Inflater::ReadBytes(void *destination, uint32 count)
 
 uint32 _stdxx_::Inflater::Skip(uint32 nBytes)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return 0;
 }
 
@@ -174,7 +174,7 @@ void Inflater::DecompressBlock()
 			}
 				break;
 			default:
-				NOT_IMPLEMENTED_ERROR; //TODO: implement me
+				NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		}
 	}
 }

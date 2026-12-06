@@ -173,5 +173,5 @@ JSONValue CommonFileFormats::ParseHumanReadableJson(TextReader &textReader)
 
 JSONValue CommonFileFormats::ParseJson(TextReader &textReader)
 {
-	return ParseHumanReadableJson(textReader); //TODO: do this correctly
+	return ParseHumanReadableJson(textReader); //FIXME: do this correctly
 }

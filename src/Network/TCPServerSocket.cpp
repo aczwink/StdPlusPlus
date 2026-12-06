@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -36,7 +36,7 @@ using namespace StdXX;
 //Local functions
 static NetAddress* GetSocketBinding(const Variant& systemHandle, uint16& port)
 {
-	//TODO: currently only ipv4 is supported
+	//FIXME: currently only ipv4 is supported
 	sockaddr_in ipv4;
 	socklen_t addrlen = sizeof(ipv4);
 	int result = getsockname(systemHandle.i32, (sockaddr*)&ipv4, &addrlen);
@@ -156,27 +156,27 @@ UniquePointer<TCPSocket> TCPServerSocket::WaitForIncomingConnections(uint64 time
 				case EAGAIN:
 					continue; //try again
 				case EBADF:
-					NOT_IMPLEMENTED_ERROR; //TODO: error occured
+					NOT_IMPLEMENTED_ERROR; //FIXME: error occured
 				case ECONNABORTED:
-					NOT_IMPLEMENTED_ERROR; //TODO: error occured
+					NOT_IMPLEMENTED_ERROR; //FIXME: error occured
 				case EINTR:
-					NOT_IMPLEMENTED_ERROR; //TODO: error occured
+					NOT_IMPLEMENTED_ERROR; //FIXME: error occured
 				case EINVAL:
-					NOT_IMPLEMENTED_ERROR; //TODO: error occured
+					NOT_IMPLEMENTED_ERROR; //FIXME: error occured
 				case EMFILE:
-					NOT_IMPLEMENTED_ERROR; //TODO: error occured
+					NOT_IMPLEMENTED_ERROR; //FIXME: error occured
 				case ENFILE:
-					NOT_IMPLEMENTED_ERROR; //TODO: error occured
+					NOT_IMPLEMENTED_ERROR; //FIXME: error occured
 				case ENOBUFS:
-					NOT_IMPLEMENTED_ERROR; //TODO: error occured
+					NOT_IMPLEMENTED_ERROR; //FIXME: error occured
 				case ENOMEM:
-					NOT_IMPLEMENTED_ERROR; //TODO: error occured
+					NOT_IMPLEMENTED_ERROR; //FIXME: error occured
 				case ENOTSOCK:
-					NOT_IMPLEMENTED_ERROR; //TODO: error occured
+					NOT_IMPLEMENTED_ERROR; //FIXME: error occured
 				case EOPNOTSUPP:
-					NOT_IMPLEMENTED_ERROR; //TODO: error occured
+					NOT_IMPLEMENTED_ERROR; //FIXME: error occured
 				case EPROTO:
-					NOT_IMPLEMENTED_ERROR; //TODO: error occured
+					NOT_IMPLEMENTED_ERROR; //FIXME: error occured
 			}
 		}
 

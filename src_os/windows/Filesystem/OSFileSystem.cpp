@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2017-2019,2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -87,7 +87,7 @@ String OSFileSystem::ToNativePath(const Path &path) const
 		//Methods
 		UniquePointer<OutputStream> CreateFile(const Path &filePath)
 		{
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			return nullptr;
 		}
 
@@ -99,7 +99,7 @@ String OSFileSystem::ToNativePath(const Path &path) const
 
 		void Flush()
 		{
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		}
 
 		AutoPointer<Directory> GetDirectory(const Path &directoryPath)
@@ -111,7 +111,7 @@ String OSFileSystem::ToNativePath(const Path &path) const
 
 		AutoPointer<const File> GetFile(const Path& filePath) const
 		{
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			return nullptr;
 		}
 
@@ -122,7 +122,7 @@ String OSFileSystem::ToNativePath(const Path &path) const
 
 		uint64 GetSize() const
 		{
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			return 0;
 		}
 
@@ -134,14 +134,14 @@ String OSFileSystem::ToNativePath(const Path &path) const
 
 			String nativePath = this->ToNativePath(path);
 			DWORD result = GetFileAttributesW((LPCWSTR)nativePath.GetRawZeroTerminatedData());
-			ASSERT(result != INVALID_FILE_ATTRIBUTES, u8"TODO: throw exception that path doesn't exist");
+			ASSERT(result != INVALID_FILE_ATTRIBUTES, u8"FIXME: throw exception that path doesn't exist");
 
 			return (result & FILE_ATTRIBUTE_DIRECTORY) != 0;
 		}
 
 		void Move(const Path &from, const Path &to)
 		{
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		}
 	} windowsFileSystem;
 

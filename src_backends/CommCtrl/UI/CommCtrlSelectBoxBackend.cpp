@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018-2019,2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -145,8 +145,8 @@ void CommCtrlSelectBoxBackend::UpdateSelection() const
 
 
 
-//TODO: NOT IMPLEMENTED:
+//FIXME: NOT IMPLEMENTED:
 void _stdxx_::CommCtrlSelectBoxBackend::SetEditable(bool enable) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implment me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implment me
 }

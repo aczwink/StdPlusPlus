@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -42,7 +42,7 @@ bool OpenCL1Program::Build()
 	case CL_BUILD_PROGRAM_FAILURE:
 		return false;
 	default:
-		ASSERT(result == CL_SUCCESS, u8"TODO: implement error handling");
+		ASSERT(result == CL_SUCCESS, u8"FIXME: implement error handling");
 	}
 
 	return false;

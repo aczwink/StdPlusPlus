@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -78,7 +78,7 @@ libavcodec_EncoderContext::libavcodec_EncoderContext(const EncodingParameters& e
 			ASSERT(codingParameters.video.pixelFormat.HasValue(), u8"You must give a pixel format.");
 
 			bool nameFound = codingParameters.video.pixelFormat.Value().GetNameIfExisting(this->namedPixelFormat);
-			ASSERT(nameFound, u8"TODO: ...");
+			ASSERT(nameFound, u8"FIXME: ...");
 
 			this->codecContext->pix_fmt = ExtensionManager::GetRootInstance().GetExtension<libavcodec_Extension>()->MapPixelFormat(this->namedPixelFormat);
 			this->codecContext->width = codingParameters.video.size.width;
@@ -86,11 +86,11 @@ libavcodec_EncoderContext::libavcodec_EncoderContext(const EncodingParameters& e
 		}
 		break;
 		default:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 
 	int ret = avcodec_open2(this->codecContext, codec, nullptr);
-	ASSERT(ret == 0, u8"TODO: implement this curroctly");
+	ASSERT(ret == 0, u8"FIXME: implement this curroctly");
 }
 
 //Destructor
@@ -110,7 +110,7 @@ void libavcodec_EncoderContext::Encode(const Frame &frame)
 		this->MapAudioFrame(frame);
 		break;
 	case DataType::Subtitle:
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	case DataType::Video:
 		this->MapVideoFrame(frame);
 		break;
@@ -127,14 +127,14 @@ void libavcodec_EncoderContext::Flush()
 void libavcodec_EncoderContext::Encode(AVFrame *frame)
 {
 	int ret = avcodec_send_frame(this->codecContext, frame);
-	ASSERT(ret >= 0, u8"TODO: implement this correctly");
+	ASSERT(ret >= 0, u8"FIXME: implement this correctly");
 
 	while(ret >= 0)
 	{
 		ret = avcodec_receive_packet(this->codecContext, this->packet);
 		if(ret == AVERROR(EAGAIN) || ret == AVERROR_EOF) //need more frames
 			return;
-		ASSERT(ret == 0, u8"TODO: implement this correctly")
+		ASSERT(ret == 0, u8"FIXME: implement this correctly")
 
 		this->MapPacket();
 
@@ -168,10 +168,10 @@ void libavcodec_EncoderContext::MapAudioFrame(const Frame &audioFrame) const
 	this->frame->ch_layout = this->MapChannelLayout(*this->Parameters().audio.sampleFormat);
 
 	int ret = av_frame_get_buffer(this->frame, 0);
-	ASSERT(ret == 0, u8"TODO: implement this correctly");
+	ASSERT(ret == 0, u8"FIXME: implement this correctly");
 
 	ret = av_frame_make_writable(this->frame);
-	ASSERT(ret == 0, u8"TODO: implement this correctly");
+	ASSERT(ret == 0, u8"FIXME: implement this correctly");
 	
 	for (uint8 i = 0; i < this->Parameters().audio.sampleFormat->nPlanes; i++)
 	{
@@ -189,7 +189,7 @@ AVChannelLayout libavcodec_EncoderContext::MapChannelLayout(const AudioSampleFor
 		av_channel_layout_default(&channelLayout, 1);
 		return channelLayout;
 	}
-	NOT_IMPLEMENTED_ERROR; //TODO: implement this correctly for all cases
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement this correctly for all cases
 }
 
 void libavcodec_EncoderContext::MapPacket()
@@ -213,7 +213,7 @@ void libavcodec_EncoderContext::MapPacket()
 void libavcodec_EncoderContext::MapVideoFrame(const Frame &videoFrame) const
 {
 	NamedPixelFormat framePixelFormat;
-	ASSERT(videoFrame.GetPixmap()->GetPixelFormat().GetNameIfExisting(framePixelFormat), u8"TODO: ...");
+	ASSERT(videoFrame.GetPixmap()->GetPixelFormat().GetNameIfExisting(framePixelFormat), u8"FIXME: ...");
 	ASSERT(this->namedPixelFormat == framePixelFormat, u8"Pixel format changed? Check what libavcodec would say to that...");
 
 	av_frame_unref(this->frame);
@@ -224,10 +224,10 @@ void libavcodec_EncoderContext::MapVideoFrame(const Frame &videoFrame) const
 	this->frame->pts = videoFrame.pts;
 
 	int ret = av_frame_get_buffer(this->frame, 0);
-	ASSERT(ret == 0, u8"TODO: implement this correctly");
+	ASSERT(ret == 0, u8"FIXME: implement this correctly");
 
 	ret = av_frame_make_writable(this->frame);
-	ASSERT(ret == 0, u8"TODO: implement this correctly");
+	ASSERT(ret == 0, u8"FIXME: implement this correctly");
 
 	const Pixmap *pixmap = videoFrame.GetPixmap();
 	const PixelFormat &pixelFormat = pixmap->GetPixelFormat();

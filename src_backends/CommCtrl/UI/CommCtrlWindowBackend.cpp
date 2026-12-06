@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2018,2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -93,7 +93,7 @@ Rect CommCtrlWindowBackend::GetChildrenRect() const
 
 Math::SizeD _stdxx_::CommCtrlWindowBackend::GetSizeHint() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return Math::SizeD();
 }
 
@@ -120,22 +120,22 @@ Size CommCtrlWindowBackend::GetSizeHint() const
 	switch (type)
 	{
 	case WindowBackendType::ComboBox:
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 		break;
 	case WindowBackendType::ListView:
 		return Size(); //no idea...
 		break;
 		case WindowBackendType::RadioButton:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			break;
 		case WindowBackendType::RenderTarget:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			break;
 		case WindowBackendType::SearchBox:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			break;
 		case WindowBackendType::TreeView:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 			break;
 		case WindowBackendType::TextEdit:
 		case WindowBackendType::Window: //at least the title should be displayed
@@ -145,7 +145,7 @@ Size CommCtrlWindowBackend::GetSizeHint() const
 		break;
 	}
 
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
     return Size();
 }
 */
@@ -198,7 +198,7 @@ void CommCtrlWindowBackend::OnMessage(WinMessageEvent& event)
 
 void CommCtrlWindowBackend::Repaint()
 {
-    NOT_IMPLEMENTED_ERROR; //TODO: implement me
+    NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 /*void CommCtrlWindowBackend::ResetView() const
@@ -227,19 +227,19 @@ void CommCtrlWindowBackend::Repaint()
 	}
 		break;
 	default:
-		NOT_IMPLEMENTED_ERROR; //TODO: implement me
+		NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 }*/
 
 FileSystem::Path CommCtrlWindowBackend::SelectExistingDirectory(const StdXX::String &title, const StdXX::Function<bool(FileSystem::Path &)> callback) const
 {
-    NOT_IMPLEMENTED_ERROR; //TODO: implement me
+    NOT_IMPLEMENTED_ERROR; //FIXME: implement me
     return FileSystem::Path();
 }
 
 StdXX::FileSystem::Path _stdxx_::CommCtrlWindowBackend::SelectExistingFile(const StdXX::String& title, const StdXX::DynamicArray<StdXX::Tuple<StdXX::String, StdXX::DynamicArray<StdXX::String>>>& filters, const StdXX::FileSystem::Path& initialPath) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return StdXX::FileSystem::Path();
 }
 
@@ -250,7 +250,7 @@ void CommCtrlWindowBackend::SetBounds(const RectD &bounds)
 
 void CommCtrlWindowBackend::SetEditable(bool enable) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me next line
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me next line
 	//SendMessageA(this->hWnd, EM_SETREADONLY, !enable, 0);
 }
 
@@ -303,12 +303,12 @@ void CommCtrlWindowBackend::Show(bool visible)
 
 void CommCtrlWindowBackend::ShowErrorBox(const String & title, const String & message) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void CommCtrlWindowBackend::ShowInformationBox(const StdXX::String & title, const StdXX::String & message) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 /*

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -58,7 +58,7 @@ static void salsa20_8_block(uint32_t out[16], uint32_t const in[16])
 #undef ROTL
 #undef QR
 }
-//TODO SALSA
+//FIXME SALSA
 
 //Local functions
 static inline void BlockXor(uint8* destsrc, const uint8* src, uint16 count)

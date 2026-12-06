@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2018 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -264,7 +264,7 @@ static gboolean ac_gtk_opengl_widget_draw(GtkWidget *widget, cairo_t *cr)
 	GLenum status = glCheckFramebufferStatus (GL_FRAMEBUFFER);
 	if (status == GL_FRAMEBUFFER_COMPLETE)
 	{
-		NOT_IMPLEMENTED_ERROR; //TODO: next line
+		NOT_IMPLEMENTED_ERROR; //FIXME: next line
 		//GtkEventSource::OpenGLWidgetRender(priv->widget);
 
 		gdk_cairo_draw_from_gl(cr, gtk_widget_get_window (widget), priv->texture, GL_TEXTURE, scale, 0, 0, w, h);

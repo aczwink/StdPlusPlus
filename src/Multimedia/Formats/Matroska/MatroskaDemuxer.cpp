@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -94,7 +94,7 @@ void MatroskaDemuxer::ReadHeader()
 
 void MatroskaDemuxer::Seek(uint64 timestamp, const class TimeScale &timeScale)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 UniquePointer<IPacket> MatroskaDemuxer::ReadPacket()
@@ -262,14 +262,14 @@ void MatroskaDemuxer::AddStream(Matroska::Track &track)
 	//encoding
 	if (!track.encodings.IsEmpty())
 	{
-		ASSERT(track.encodings.GetNumberOfElements() == 1, u8"TODO: Multiple encodings is currently not implemented.");
+		ASSERT(track.encodings.GetNumberOfElements() == 1, u8"FIXME: Multiple encodings is currently not implemented.");
 		const TrackEncoding& trackEncoding = track.encodings[0];
 
-		ASSERT(trackEncoding.scope == TrackEncodingScope::AllFrameContent, u8"TODO: Only frame data encoding is currently implemented.");
-		ASSERT(trackEncoding.type == TrackEncodingType::Compression, u8"TODO: Only compression is currently implemented (not encryption).");
+		ASSERT(trackEncoding.scope == TrackEncodingScope::AllFrameContent, u8"FIXME: Only frame data encoding is currently implemented.");
+		ASSERT(trackEncoding.type == TrackEncodingType::Compression, u8"FIXME: Only compression is currently implemented (not encryption).");
 
 		//header stripping
-		ASSERT(trackEncoding.compression.algorithm == TrackCompressionAlgorithm::HeaderStripping, u8"TODO: Only header stripping compression is currently implemented.");
+		ASSERT(trackEncoding.compression.algorithm == TrackCompressionAlgorithm::HeaderStripping, u8"FIXME: Only header stripping compression is currently implemented.");
 		this->tracks[track.number].strippedHeader = trackEncoding.compression.settings;
 	}
 	

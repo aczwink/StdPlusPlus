@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2023-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -25,8 +25,8 @@ void DDS_Muxer::Finalize()
 {
 	DataWriter dataWriter(false, this->outputStream);
 
-	//TODO: when storing mip maps, these fields need to be changed
-	//TODO: mip maps could be realized by using multiple video streams. a bit complicated but anything else would be weird :S
+	//FIXME: when storing mip maps, these fields need to be changed
+	//FIXME: mip maps could be realized by using multiple video streams. a bit complicated but anything else would be weird :S
 	this->outputStream.SeekTo(this->flagsOffset);
 	dataWriter.WriteUInt32(0x1007);
 
@@ -93,7 +93,7 @@ uint32 DDS_Muxer::ComputePitchSize() const
 		case CodingFormatId::S3TC_DXT1:
 			return Math::Max( 1_u32, ((codecParameters.video.size.width + 3_u32) / 4_u32) ) * 8_u32;
 	}
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return 0;
 }
 
@@ -115,7 +115,7 @@ void DDS_Muxer::WritePixelFormat(DataWriter& dataWriter)
 			colorSpaceFlags = 0x20001;
 			break;
 		default:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 
 	uint32 fourCC = 0;
@@ -129,7 +129,7 @@ void DDS_Muxer::WritePixelFormat(DataWriter& dataWriter)
 			fourCC = FOURCC(u8"DXT1");
 			break;
 		default:
-			NOT_IMPLEMENTED_ERROR; //TODO: implement me
+			NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	}
 	uint32 compressionFlags = isCompressed ? 4 : 0;
 

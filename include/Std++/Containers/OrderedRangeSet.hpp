@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019-2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -158,7 +158,7 @@ namespace StdXX
                 }
                 else
                 {
-                    NOT_IMPLEMENTED_ERROR; //TODO: implement me
+                    NOT_IMPLEMENTED_ERROR; //FIXME: implement me
                 }
             }
         }

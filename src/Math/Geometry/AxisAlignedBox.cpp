@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -74,7 +74,7 @@ void AxisAlignedBox<ScalarType>::Merge(const Vector3<ScalarType> &refV)
 template <typename ScalarType>
 float32 AxisAlignedBox<ScalarType>::SquaredDistanceTo(const Vector4S &refPoint) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return 0;
 }
 

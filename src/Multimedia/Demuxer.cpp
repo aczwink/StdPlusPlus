@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2020 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -165,7 +165,7 @@ void Demuxer::DeriveDurationFromPacketTimestamps()
 	Stream *pStream;
 	BinaryTreeSet<uint32> streamsThatRequireDuration;
 
-	//TODO: do this only if byte seeking is allowed
+	//FIXME: do this only if byte seeking is allowed
 
 	const uint32 maxSearchSize = this->GetNumberOfStreams() * 10000;
 
@@ -219,7 +219,7 @@ void Demuxer::ExtractInfo(const IPacket& packet)
 			//if we have a parser... it may suggest a codec id
 			if (ParserContext *parserContext = pStream->GetParserContext())
 			{
-				NOT_IMPLEMENTED_ERROR; //TODO:; next lines
+				NOT_IMPLEMENTED_ERROR; //FIXME:; next lines
 				/*
 				CodecId codecId;
 

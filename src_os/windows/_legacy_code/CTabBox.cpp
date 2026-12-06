@@ -33,7 +33,7 @@ CRect CTabBox::GetChildrenRect() const
 
 	rc = AWidgetContainer::GetChildrenRect();
 
-	//TODO
+	//FIXME
 	
 	return rc;
 }

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020-2024 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2020-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -34,7 +34,7 @@ libavformat_Muxer::libavformat_Muxer(const libavformat_Format &format, SeekableO
 	this->avOutputFormat = format.OutputFormat();
 
 	int ret = avformat_alloc_output_context2(&this->fmt_ctx, format.OutputFormat(), nullptr, nullptr);
-	ASSERT(ret >= 0, u8"TODO: DO THIS CORRECTLY");
+	ASSERT(ret >= 0, u8"FIXME: DO THIS CORRECTLY");
 
 	if (!(this->avOutputFormat->flags & AVFMT_NOFILE))
 	{
@@ -101,7 +101,7 @@ void libavformat_Muxer::WriteHeader()
 	}
 
 	int ret = avformat_write_header(this->fmt_ctx, nullptr);
-	ASSERT(ret >= 0, u8"TODO: DO THIS CORRECTLY");
+	ASSERT(ret >= 0, u8"FIXME: DO THIS CORRECTLY");
 	
 	//avformat_write_header changes the time_base
 	for(uint32 i = 0; i < this->GetNumberOfStreams(); i++)
@@ -121,5 +121,5 @@ void libavformat_Muxer::WritePacket(const IPacket& packet)
 	libavformatExtension->MapPacket(packet, pkt);
 
 	int ret = av_interleaved_write_frame(this->fmt_ctx, &pkt);
-	ASSERT(ret >= 0, u8"TODO: DO THIS CORRECTLY");
+	ASSERT(ret >= 0, u8"FIXME: DO THIS CORRECTLY");
 }

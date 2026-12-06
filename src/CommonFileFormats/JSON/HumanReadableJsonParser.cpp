@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019-2025 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -38,7 +38,7 @@ uint32 HumanReadableJsonParser::ParseEscapedCharacter()
 {
 	if(this->Accept(u8'\\'))
 		return u8'\\';
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 JSONValue HumanReadableJsonParser::ParseNumber()
@@ -134,7 +134,7 @@ JSONValue HumanReadableJsonParser::ParseValue()
 			return this->ParseStringLiteral();
 	}
 
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return JSONValue();
 }
 

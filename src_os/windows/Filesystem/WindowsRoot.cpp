@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2017-2019,2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Std++.
 *
@@ -128,48 +128,48 @@ DirectoryIterator WindowsRoot::end() const
 //NOT IMPLEMENTED
 UniquePointer<OutputStream> _stdxx_::WindowsRoot::CreateFile(const String & name)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return UniquePointer<OutputStream>();
 }
 
 void _stdxx_::WindowsRoot::CreateSubDirectory(const String & name)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 bool _stdxx_::WindowsRoot::Exists(const Path & path) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return false;
 }
 
 AutoPointer<const File> _stdxx_::WindowsRoot::GetFile(const String & name) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return AutoPointer<const File>();
 }
 
 FileSystem * _stdxx_::WindowsRoot::GetFileSystem()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return nullptr;
 }
 
 const FileSystem * _stdxx_::WindowsRoot::GetFileSystem() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return nullptr;
 }
 
 AutoPointer<const Directory> _stdxx_::WindowsRoot::GetParent() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return AutoPointer<const Directory>();
 }
 
 Path _stdxx_::WindowsRoot::GetPath() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return Path();
 }
 
@@ -182,18 +182,18 @@ AutoPointer<Directory> _stdxx_::WindowsRoot::GetSubDirectory(const String & name
 
 AutoPointer<const Directory> _stdxx_::WindowsRoot::GetSubDirectory(const String & name) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return AutoPointer<const Directory>();
 }
 
 uint64 _stdxx_::WindowsRoot::GetStoredSize() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return uint64();
 }
 
 uint64 _stdxx_::WindowsRoot::GetSize() const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return uint64();
 }*/

@@ -40,8 +40,8 @@ CSize CProgressBar::GetSizeHint() const
 		{
 			SIZE size;
 
-			//TODO: calc min width
-			//TODO: this seems to be working... dont known how it is with different fonts
+			//FIXME: calc min width
+			//FIXME: this seems to be working... dont known how it is with different fonts
 
 			size.cx = 50;
 			size.cy = 25;

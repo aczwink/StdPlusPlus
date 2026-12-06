@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2017-2019 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2017-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Std++.
  *
@@ -30,7 +30,7 @@ using namespace StdXX::UI;
 //Private methods
 void LineEdit::Backend_Create()
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: new implementation
+	NOT_IMPLEMENTED_ERROR; //FIXME: new implementation
 	//this->backend = CreateWidgetPrivateData(gtk_entry_new(), this);
 	gtk_widget_show(THIS); //default to show
 
